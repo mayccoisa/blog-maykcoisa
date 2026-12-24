@@ -39,6 +39,7 @@ MENU = [
     {"label": "Referências", "url": "/referencias/"},
     {"label": "Sobre", "url": "/sobre/"},
 ]
+DESCRICAO = "Portfólio e blog de Maycon Rocha, Product Manager: cases, projetos e artigos sobre produto."
 # O menu do inglês é a navegação secundária do Ghost
 MENU_EN = [
     {"label": "Home", "url": "/en/"},
@@ -50,13 +51,16 @@ MENU_EN = [
 
 
 def aplicar(banco):
-    """Tira os exemplos do ar, troca os menus e importa cases e páginas. O Ghost precisa estar parado."""
+    """Tira os exemplos do ar, troca menus e descrição, e importa cases e páginas. O Ghost precisa estar parado."""
     conteudo = os.path.dirname(os.path.dirname(banco))
     shutil.copy2(os.path.join(RAIZ, "ghost", "routes.yaml"), os.path.join(conteudo, "settings", "routes.yaml"))
     conn = sqlite3.connect(banco)
     conn.executemany("update posts set status = 'draft' where slug = ?", [(s,) for s in EXEMPLOS])
     for chave, menu in (("navigation", MENU), ("secondary_navigation", MENU_EN)):
         conn.execute("update settings set value = ? where key = ?", (json.dumps(menu, ensure_ascii=False), chave))
+    conn.execute("update settings set value = ? where key = 'description'", (DESCRICAO,))
+    # Sem isto o Ghost põe ?ref=localhost no fim dos links externos
+    conn.execute("update settings set value = 'false' where key = 'outbound_link_tagging'")
     conn.commit()
     conn.close()
     for script in ("importar-cases.py", "atualizar-paginas.py"):

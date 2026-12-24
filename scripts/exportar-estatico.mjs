@@ -234,6 +234,12 @@ async function baixarRss(idioma) {
         }
         let xml = await resposta.text();
         xml = xml.split(ORIGEM).join(baseDoSite);
+        // O Ghost tem uma descricao so, em portugues: a do ingles vem da pagina inicial em ingles
+        if (idioma) {
+            const inicial = await (await fetch(`${ORIGEM}${idioma}/`)).text();
+            const [, descricao] = inicial.match(/<meta name="description" content="([^"]+)"/) ?? [];
+            if (descricao) xml = xml.replace(/(<description><!\[CDATA\[)[^\]]*/, (tudo, inicio) => inicio + descricao);
+        }
         await salvar(join(SAIDA, idioma, 'rss.xml'), xml);
         console.log(`${idioma}/rss.xml gerado`);
     } catch (erro) {
