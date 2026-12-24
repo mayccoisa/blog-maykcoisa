@@ -1,0 +1,48 @@
+{{!< default}}
+<section class="abertura">
+    <div class="wrap abertura-grade">
+        <h1 aria-label="From idea to product. Time to build, test and improve.">From idea to product. <span class="abertura-linha">Time to <em class="palavras" aria-hidden="true"><span>build.</span><span>test.</span><span>analyze.</span><span>refine.</span><span>improve.</span><span>imagine.</span></em></span></h1>
+        <p>Building products since 2021, between omnichannel customer service and AI applied to conversation data. My focus is solving real customer pain and making sure the product scales without losing sight of it.</p>
+        <div class="abertura-lado">
+            <a class="botao botao-contorno" href="https://drive.google.com/file/d/1Qv8SVY0yPY_PABXSC_Ir0BVBxsa2U7Cb/view?usp=sharing" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+                Download CV
+            </a>
+            {{#foreach posts limit="1"}}<span>Latest post: {{date format="D MMM YYYY" locale="en"}}</span>{{/foreach}}
+        </div>
+    </div>
+</section>
+
+{{#if posts}}
+    <div data-linha-do-tempo>
+        <div class="filtros">
+            <div class="wrap filtros-barra">
+                <div class="filtros-botoes" role="group" aria-label="Filter by type" hidden>
+                    <button type="button" data-filtro="tudo" aria-pressed="true">All</button>
+                    <button type="button" data-filtro="artigos" data-cat="artigos" aria-pressed="false">Articles</button>
+                    <button type="button" data-filtro="weon" data-cat="weon" aria-pressed="false">WeON</button>
+                    <button type="button" data-filtro="produtos" data-cat="produtos" aria-pressed="false">Products</button>
+                    <button type="button" data-filtro="jogos" data-cat="jogos" aria-pressed="false">Games</button>
+                </div>
+                <span class="filtros-total" role="status">{{plural pagination.total empty="Nothing published" singular="% post" plural="% posts"}}</span>
+            </div>
+        </div>
+
+        <div class="wrap">
+            {{#get "posts" filter="featured:true+tag:hash-en" limit="1" include="tags" as |marcado|}}
+                {{#foreach marcado}}{{> destaque}}{{/foreach}}
+            {{/get}}
+
+            <div class="linha-do-tempo">
+                {{#foreach posts}}{{#unless featured}}{{> linha}}{{/unless}}{{/foreach}}
+            </div>
+        </div>
+    </div>
+{{else}}
+    <section class="wrap empty-state">
+        <h1>Nothing published here yet.</h1>
+        <p>The first article is on its way.</p>
+    </section>
+{{/if}}
+
+{{> contato}}

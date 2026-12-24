@@ -5,10 +5,9 @@
 
         {{#if @page.show_title_and_feature_image}}
             <header class="post-head page-head">
-                {{#match slug "sobre"}}
+                {{#has slug="sobre,en-about"}}
                     <img class="about-mark about-mark-lg page-mark" src="{{asset "images/avatar.png"}}" alt="" width="64" height="64" />
-                    <span class="eyebrow">Quem escreve</span>
-                {{/match}}
+                {{/has}}
                 <h1>{{title}}</h1>
                 {{#if custom_excerpt}}<p class="post-dek">{{custom_excerpt}}</p>{{/if}}
             </header>

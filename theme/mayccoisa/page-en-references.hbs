@@ -1,0 +1,18 @@
+{{!< default}}
+{{!-- Página /en/references/, versão em inglês de page-referencias.hbs. A lista vem de partials/referencias/dados-en.hbs. --}}
+<section class="wrap intro proj-intro">
+    <div class="intro-top">
+        <span class="intro-sign">{{> "referencias/total"}} repositories · all tested by me</span>
+    </div>
+    <h1>Repositories I have used and <em>recommend.</em></h1>
+    <p class="proj-lead">Click a row to see where I used it and why I recommend it. The GitHub icon goes straight to the repository. This is not a list of GitHub stars: only what I have actually worked with gets in. The list grows as I use new things.</p>
+</section>
+
+<div class="wrap ref-lista">
+    {{> "referencias/dados-en"}}
+</div>
+
+<section class="wrap closing">
+    <h2>Almost every project of mine uses one of these references.</h2>
+    <a href="{{@site.url}}/en/projects/">See the projects <span aria-hidden="true">↗</span></a>
+</section>

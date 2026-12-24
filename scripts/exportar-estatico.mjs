@@ -18,7 +18,7 @@
  * do Ghost (busca Sodo).
  */
 
-import { mkdir, readdir, rm, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 
 const ORIGEM = (process.env.GHOST_URL || 'http://localhost:2368').replace(/\/$/, '');
@@ -32,11 +32,14 @@ const EXTENSOES_ASSET = new Set([
 ]);
 
 // Rotas que nao devem virar pagina estatica
-const IGNORAR = ['/rss/', '/webmentions/', '/ghost/', '/members/', '/portal/', '/.ghost/'];
+const IGNORAR = ['/rss/', '/en/rss/', '/webmentions/', '/ghost/', '/members/', '/portal/', '/.ghost/'];
 
 const paginasVistas = new Set();
 const assetsVistos = new Set();
 const fila = ['/'];
+// Paginas que o Ghost redireciona para o endereco definitivo (ghost/routes.yaml)
+const redirecionadas = new Map();
+const enderecosNoSitemap = new Set();
 const relatorio = { paginas: 0, assets: 0, erros: [] };
 
 const baseDoSite = SITE + BASE;
@@ -125,6 +128,9 @@ function transformar(html) {
         return `srcset="${partes.join(', ')}"`;
     });
 
+    // O Ghost poe "(Page 1)" no titulo da inicial em ingles
+    saida = saida.replaceAll(' (Page 1)', '');
+
     // Origem do Ghost vira o endereco publico
     saida = saida.split(ORIGEM).join(baseDoSite);
 
@@ -149,6 +155,11 @@ async function baixarAsset(urlPath) {
         // Esconde a busca no CSS do tema
         if (extensao(urlPath) === '.css' && urlPath.includes('/assets/css/')) {
             corpo = Buffer.concat([corpo, Buffer.from(`\n${cssExtra}\n`)]);
+            // Imagens citadas so no CSS nao aparecem no HTML: baixa por aqui
+            for (const [, alvo] of corpo.toString('utf8').matchAll(/url\(["']?([^"')]+)["']?\)/g)) {
+                if (/^(data:|https?:)/.test(alvo)) continue;
+                await baixarAsset(new URL(alvo, ORIGEM + urlPath).pathname);
+            }
         }
 
         // Sitemaps e afins precisam apontar para o endereco publico
@@ -157,6 +168,11 @@ async function baixarAsset(urlPath) {
             texto = texto.replace(/<\?xml-stylesheet[^?]*\?>/g, '');
             texto = texto.split(ORIGEM).join(baseDoSite);
             corpo = Buffer.from(texto, 'utf8');
+        }
+
+        // A versao em texto de cada artigo cita o proprio endereco
+        if (extensao(urlPath) === '.md') {
+            corpo = Buffer.from(corpo.toString('utf8').split(ORIGEM).join(baseDoSite), 'utf8');
         }
 
         await salvar(destinoDoAsset(urlPath), corpo);
@@ -176,6 +192,14 @@ async function processarPagina(urlPath) {
         if (!resposta.ok) {
             relatorio.erros.push(`pagina ${urlPath}: ${resposta.status}`);
             return;
+        }
+        if (resposta.redirected) {
+            const definitivo = new URL(resposta.url).pathname;
+            if (definitivo !== urlPath) {
+                redirecionadas.set(urlPath, definitivo);
+                fila.push(definitivo);
+                return;
+            }
         }
         html = await resposta.text();
     } catch (erro) {
@@ -201,20 +225,36 @@ async function processarPagina(urlPath) {
     }
 }
 
-async function baixarRss() {
+async function baixarRss(idioma) {
     try {
-        const resposta = await fetch(`${ORIGEM}/rss/`);
+        const resposta = await fetch(`${ORIGEM}${idioma}/rss/`);
         if (!resposta.ok) {
-            relatorio.erros.push(`rss: ${resposta.status}`);
+            relatorio.erros.push(`rss ${idioma}: ${resposta.status}`);
             return;
         }
         let xml = await resposta.text();
         xml = xml.split(ORIGEM).join(baseDoSite);
-        await salvar(join(SAIDA, 'rss.xml'), xml);
-        console.log('rss.xml gerado');
+        await salvar(join(SAIDA, idioma, 'rss.xml'), xml);
+        console.log(`${idioma}/rss.xml gerado`);
     } catch (erro) {
         relatorio.erros.push(`rss: ${erro.message}`);
     }
+}
+
+/** O Ghost deixa fora do sitemap as paginas com rota propria: entram aqui as que faltam. */
+async function completarSitemap() {
+    const arquivo = join(SAIDA, 'sitemap-pages.xml');
+    let xml;
+    try {
+        xml = await readFile(arquivo, 'utf8');
+    } catch {
+        return;
+    }
+    const faltam = [...paginasVistas].filter(
+        (p) => p.startsWith('/en/') && !p.includes('#') && !enderecosNoSitemap.has(p) && !redirecionadas.has(p)
+    );
+    const entradas = faltam.sort().map((p) => `<url><loc>${baseDoSite}${p}</loc></url>`);
+    await salvar(arquivo, xml.replace('</urlset>', `${entradas.join('')}</urlset>`));
 }
 
 async function baixarExtras() {
@@ -226,6 +266,7 @@ async function baixarExtras() {
             const resposta = await fetch(ORIGEM + caminho);
             if (!resposta.ok) continue;
             let texto = await resposta.text();
+            texto = texto.replace(/<\?xml-stylesheet[^?]*\?>/g, '');
             texto = texto.split(ORIGEM).join(baseDoSite);
             await salvar(join(SAIDA, destino), texto);
         } catch {
@@ -284,7 +325,9 @@ async function main() {
         const { paginas, mapas } = await lerSitemap(`${ORIGEM}/sitemap.xml`);
         for (const local of paginas) {
             const caminho = normalizar(local);
-            if (caminho && !IGNORAR.some((p) => caminho.startsWith(p))) fila.push(caminho);
+            if (!caminho) continue;
+            enderecosNoSitemap.add(caminho);
+            if (!IGNORAR.some((p) => caminho.startsWith(p))) fila.push(caminho);
         }
         for (const mapa of mapas) {
             const caminho = normalizar(mapa);
@@ -300,7 +343,9 @@ async function main() {
         await Promise.all(lote.map(processarPagina));
     }
 
-    await baixarRss();
+    await baixarRss('');
+    await baixarRss('/en');
+    await completarSitemap();
     await baixarExtras();
     await copiarRestante();
 

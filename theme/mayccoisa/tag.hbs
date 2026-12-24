@@ -1,26 +1,19 @@
 {{!< default}}
-<div class="wrap">
+<div class="wrap" data-linha-do-tempo>
     <header class="archive-head">
         {{#tag}}
-            <span class="eyebrow">Assunto</span>
             <h1>{{name}}</h1>
             {{#if description}}<p class="archive-desc">{{description}}</p>{{/if}}
         {{/tag}}
-        <span class="section-count">{{plural pagination.total empty="Nenhum artigo publicado" singular="% artigo" plural="% artigos"}}</span>
+        <span class="section-count">{{#match @root.relativeUrl "~^" "/en/"}}{{plural pagination.total empty="Nothing published" singular="% post" plural="% posts"}}{{else}}{{plural pagination.total empty="Nada publicado" singular="% publicação" plural="% publicações"}}{{/match}}</span>
     </header>
 
     {{#if posts}}
-        <div class="editorial">
-            <section class="feed">
-                <div class="grid">
-                    {{#foreach posts}}{{> card}}{{/foreach}}
-                </div>
-                {{> pagination}}
-            </section>
-
-            {{> sidebar}}
+        <div class="linha-do-tempo">
+            {{#foreach posts}}{{> linha}}{{/foreach}}
         </div>
+        {{> pagination}}
     {{else}}
-        <p class="empty-note">Ainda não há artigos neste assunto. <a href="{{@site.url}}">Voltar ao início</a>.</p>
+        <p class="empty-note">{{#match @root.relativeUrl "~^" "/en/"}}Nothing here yet. <a href="{{@site.url}}/en/">Back to home</a>.{{else}}Ainda não há nada neste assunto. <a href="{{@site.url}}">Voltar ao início</a>.{{/match}}</p>
     {{/if}}
 </div>

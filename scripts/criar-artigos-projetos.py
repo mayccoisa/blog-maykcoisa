@@ -42,13 +42,14 @@ def atual():
     return datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d %H:%M:%S")
 
 
-def carregar_artigos():
+def carregar_artigos(nome="artigo.py"):
+    """Lê os artigos; com "artigo.en.py", as versões em inglês."""
     artigos = []
     for slug in sorted(os.listdir(CONTEUDO)):
-        arquivo = os.path.join(CONTEUDO, slug, "artigo.py")
+        arquivo = os.path.join(CONTEUDO, slug, nome)
         if not os.path.exists(arquivo):
             continue
-        spec = importlib.util.spec_from_file_location(f"artigo_{slug}", arquivo)
+        spec = importlib.util.spec_from_file_location(f"artigo_{slug}_{len(nome)}", arquivo)
         modulo = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(modulo)
         artigos.append({**modulo.ARTIGO, "slug": slug, "pasta": os.path.dirname(arquivo)})
@@ -196,11 +197,12 @@ def copiar_imagens(artigo):
 
 
 def gravar(conn, autor, artigo):
-    slug = artigo["slug"]
+    # A versão em inglês usa as imagens da original e tem endereço próprio
+    slug = artigo.get("endereco", artigo["slug"])
     copiar_imagens(artigo)
 
     def url_imagem(arquivo):
-        return f"__GHOST_URL__/content/images/projetos/{slug}/{arquivo}"
+        return f"__GHOST_URL__/content/images/projetos/{artigo['slug']}/{arquivo}"
 
     blocos = artigo["blocos"]
     lexical = json.dumps({"root": {"children": [bloco_lexical(t, v, url_imagem) for t, v in blocos],

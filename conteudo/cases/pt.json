@@ -1,0 +1,513 @@
+[
+  {
+    "slug": "weon-customer-success-hub",
+    "tipo": "weon",
+    "data": "2026-06-12",
+    "area": "Customer Success",
+    "titulo": "Customer Success antes do churn",
+    "titulo_longo": "Do omnichannel reativo ao hub de Customer Success",
+    "resumo": "Reuni saúde da carteira e receita em risco para antecipar a ação dos gestores.",
+    "chamada": "Conduzi, junto com o time, o reposicionamento do produto de \"plataforma de atendimento omnichannel\" para hub de Customer Success, dando à liderança a primeira visão consolidada de receita em risco.",
+    "capa": "customer-success.webp",
+    "chips": [
+      "HealthScore",
+      "Receita em risco"
+    ],
+    "numeros": [],
+    "contexto": "O WeON era percebido, interna e externamente, como uma plataforma de atendimento omnichannel, sem leitura de receita por trás. Gestores de conta operavam por planilha: histórico de conversa em uma tela, indicadores financeiros em outra, risco de churn invisível. Decisões eram reativas: o cancelamento chegava na mesa antes de qualquer sinal de alerta. A pergunta de negócio que coloquei foi como transformar interações que já existiam em visibilidade de receita.",
+    "entregas": [
+      "Módulo Minha Carteira: single source of truth com penetração, Healthscore, histórico unificado online+offline e MRR em risco por gestor",
+      "Algoritmo de risco de churn baseado em zonas de silêncio e variações de CSAT, calibrado junto ao time de CS antes do release",
+      "QualificAI: camada de IA para tagueamento e sumarização de atendimentos, permitindo análise em escala sem crescer headcount",
+      "Roadmap negociado com C-level conectando cada entrega a um indicador de receita declarado"
+    ],
+    "mudou": "Gestores de conta pararam de abrir o dia pelo inbox e passaram a abrir pelo Minha Carteira, mudança de comportamento visível já na primeira semana. A conversa de renovação deixou de nascer do pedido de cancelamento e passou a nascer da queda do Healthscore, com dias de antecedência em vez de nenhum. Receita em risco virou pauta recorrente com a liderança, sustentada por número que sai do produto e não de planilha montada à mão. E o QualificAI destravou a leitura de atendimento em escala, sem depender de alguém sentar para ouvir conversa por conversa.",
+    "galeria": [
+      {
+        "arquivo": "weon-carteira.webp",
+        "legenda": "Minha Carteira: HealthScore por conta, faixa de saúde, tempo desde o último contato (a zona de silêncio que antecede o churn) e o gestor responsável, no lugar da planilha."
+      }
+    ]
+  },
+  {
+    "slug": "ai-applied-to-weon",
+    "tipo": "weon",
+    "data": "2026-06-12",
+    "area": "IA aplicada",
+    "titulo": "XRM: da conversa à decisão",
+    "titulo_longo": "XRM: a conversa é o diamante bruto",
+    "resumo": "Transformei conversas em inteligência para o CRM, com IA e aprovação humana.",
+    "chamada": "Conduzi o conceito de XRM, o CRM vivo da WeON, que se preenche a partir das conversas e não de alguém digitando depois. A analogia que guia o produto é a do diamante: a conversa chega bruta, e cada camada de IA lapida uma parte dela até virar decisão pronta para quem cuida da carteira.",
+    "capa": "xrm.webp",
+    "chips": [
+      "ChurnBuster",
+      "MonitorIA"
+    ],
+    "numeros": [],
+    "contexto": "Todo CRM depende de alguém registrar depois o que aconteceu na conversa, e essa é justamente a tarefa que a operação mais pula. O resultado é um retrato do passado, incompleto e atrasado, enquanto tudo o que importa sobre o cliente já foi dito, com todas as letras, no WhatsApp, na ligação e no e-mail. A frente de IA nasceu dentro da Orgânia, uma subempresa que deveria operar apartada, com produto, login e contrato próprios. Defendi, junto à liderança e ao time, a virada: o valor não estava em vender IA solta, e sim em tratar a conversa que o cliente já gera todo dia como a matéria-prima do relacionamento. Daí veio o XRM, e a analogia que usamos para explicá-lo. A conversa é um diamante bruto: ninguém vende pedra bruta, o valor aparece na lapidação, e o XRM é esse processo.",
+    "diagrama": "xrm-lapidacao",
+    "entregas": [
+      "O conceito de XRM: o CRM deixa de ser formulário preenchido depois e passa a ser alimentado pela própria conversa, com cada camada de IA responsável por lapidar uma parte dela, do sinal à ação.",
+      "QualificAI: lê, transcreve e classifica cada atendimento, e grava a qualificação da IA separada da humana, para as duas nunca disputarem o mesmo campo.",
+      "MonitorIA: dá nota ao agente com base em tópicos configurados por setor pelo gestor (cordialidade, aderência ao script, qualidade da explicação, próximos passos) e devolve um feedback que diz o que ele acertou, o que precisa melhorar e em qual trecho da conversa o problema apareceu.",
+      "ChurnBuster: procura indícios de cancelamento no lado do contato, mesmo quando o cliente não diz que quer sair. Lê padrões de linguagem, mudança de tom ao longo do tempo, queda de engajamento e menções indiretas a concorrente, e marca a conta antes do pedido formal de cancelamento.",
+      "CRM vivo: recebe um intervalo de tempo, lê todos os atendimentos do contato ou da empresa nesse intervalo e extrai o contexto que ninguém anotou (tarefas em aberto, sinais de insatisfação, decisões pendentes, próximos passos prometidos). Propõe, pede aprovação e só então preenche o CRM.",
+      "Nôa: o agente que já leu a conversa antes de quem atende. Responde sobre produto, política e cliente dentro da tela de atendimento e chega com a próxima ação pronta (mensagem, proposta ou tarefa), que só sai com a aprovação de uma pessoa.",
+      "Pipeline: conduzi o PRD da peça que faltava ao XRM, o lugar onde o assunto que atravessa várias conversas (uma negociação, um chamado, uma ordem de serviço) vive do começo ao fim. Cada card reúne contatos, empresa, atendimentos, arquivos e os dados que aquele processo exige, em etapas configuradas por área e com acesso controlado por Pipe."
+    ],
+    "mudou": "O insight de atendimento, que dependia de alguém sentar e ouvir conversa por conversa, passou a chegar no instante em que o atendimento termina, com qualificação, nota, feedback e indício de churn no mesmo lugar. A janela entre o problema acontecer e o gestor enxergar encolheu de dias para minutos, e a decisão (orientar o agente, acionar o cliente, mexer no playbook) deixou de competir com a lentidão da análise. O CRM deixou de ser um formulário preenchido depois e virou uma base alimentada pela própria conversa, com aprovação humana, o que tirou da operação justamente a tarefa que mais produz dado faltante. E a aposta se inverteu comercialmente: a Orgânia, que nasceria como empresa apartada, virou a camada de IA nativa do WeON, e o XRM passou a ser a categoria com que a WeON se apresenta ao mercado.",
+    "escolhas": [
+      "Inverti o posicionamento original da Orgânia, de empresa apartada para camada nativa do WeON. Vender IA solta duplicaria onboarding, login e base de contato; integrar nativamente transforma o atendimento que já roda em matéria-prima de inteligência, sem custo de coleta novo. O trade-off real foi de roadmap: ganhei dependência crítica do core do produto e perdi a flexibilidade de levar a Orgânia para outros verticais sem alinhar com a plataforma.",
+      "Recusei a tentação de vender uma única análise de atendimento genérica. Cada setor (suporte, comercial, sucesso) tem critério próprio de qualidade: cordialidade não pesa igual em vendas e em suporte, follow-up não pesa igual em onboarding e em renovação. A MonitorIA avalia por tópicos configurados por setor pelo gestor, e não por um prompt mestre. É mais lento de implantar e exige um setup por cliente, mas evita o caminho em que análise genérica vira ruído e o gestor para de abrir o produto na segunda semana.",
+      "Separei explicitamente quem está sendo analisado em cada camada. A MonitorIA olha para o agente da empresa que atendeu; o ChurnBuster olha para o contato do outro lado. Avaliei juntar tudo num score único e descartei: misturar os dois lados esconde de quem é o problema. Um atendimento ruim porque o agente errou pede coaching; um atendimento ruim porque o cliente já está com um pé fora pede ação comercial. São rotas de decisão diferentes, com donos diferentes.",
+      "Nenhuma escrita no CRM sai sem aprovação humana. A IA lê o histórico, propõe o que preencher e quem atende aprova item a item; o Nôa segue a mesma regra, com a mensagem, a proposta e a tarefa prontas, mas só enviadas por uma pessoa. É mais fricção do que o preenchimento silencioso, mas o preenchimento sem aprovação destrói a confiança no dado no primeiro erro visível, e o CRM deixa de ser fonte de verdade. Confiança é mais cara de reconstruir do que fricção é de tolerar.",
+      "Fiz o Pipeline nascer separado do módulo de Tarefas. Os dois pareciam a mesma coisa (quadro, colunas, cards), mas tarefa é algo a fazer com prazo, e o card do Pipeline é um assunto de negócio que atravessa semanas e várias conversas. Juntar teria sido mais rápido de entregar e faria o produto chamar duas coisas diferentes pelo mesmo nome. A ponte ficou de mão única: o card gera tarefa, a tarefa nunca vira card."
+    ],
+    "galeria": [
+      {
+        "arquivo": "weon-ia-analise.webp",
+        "legenda": "ChurnBuster e MonitorIA dentro da própria tela do atendimento: sinais de churn categorizados, score de sentimento e a transcrição que sustenta cada conclusão."
+      }
+    ]
+  },
+  {
+    "slug": "uaw",
+    "tipo": "weon",
+    "data": "2026-09-15",
+    "area": "Produto interno",
+    "titulo": "UAW: a carteira numa só tela",
+    "titulo_longo": "UAW: tudo o que a empresa sabe do cliente numa tela só",
+    "resumo": "Consolidei dados de 141 clientes numa plataforma usada por cinco áreas.",
+    "chamada": "Concebi e construí, junto com o gerente de engenharia e escrevendo a maior parte do código com agentes de IA, a plataforma interna onde hoje 30 pessoas, da diretoria à engenharia, coletam e consultam os dados dos 141 clientes da base. Do primeiro commit à produção em cerca de sete semanas.",
+    "capa": "uaw.webp",
+    "chips": [
+      "141 clientes",
+      "30 usuários",
+      "Cinco áreas"
+    ],
+    "numeros": [
+      {
+        "value": "30",
+        "label": "usuários, da diretoria à engenharia"
+      },
+      {
+        "value": "141",
+        "label": "clientes cadastrados, a base inteira"
+      },
+      {
+        "value": "5",
+        "label": "áreas: diretoria, CSM, projetos, suporte e engenharia"
+      },
+      {
+        "value": "~7 sem.",
+        "label": "do primeiro commit à produção"
+      }
+    ],
+    "contexto": "Na WeON, cada cliente tem a própria instância da plataforma, com login próprio, e é lá que mora o dado dele: quanto atende, por quais canais, quantos agentes usam, o que respondeu na última pesquisa. Para qualquer pergunta sobre um cliente, alguém entrava instância por instância. Rodar a mesma pesquisa de NPS ou CSAT em vários clientes significava recriar a campanha em cada um, e o resultado ficava preso no ambiente de cada cliente, sem leitura consolidada da carteira para a diretoria. Não havia um cadastro central das instâncias com o sinal de saúde da conexão, nem como medir o quanto cada cliente usava de fato a plataforma. A pergunta que coloquei foi: e se a empresa inteira olhasse para o mesmo cliente, no mesmo lugar, com o dado vindo da própria instância?",
+    "diagrama": "uaw-antes-depois",
+    "entregas": [
+      "Discovery e documentação de produto: PRD, épicos e features, com quatro personas (Produto, Customer Success, Diretoria e Comercial) que viraram os próprios papéis de acesso do sistema.",
+      "Empresas: cadastro central das instâncias dos 141 clientes, com monitoramento da saúde da conexão e da fase de implantação de cada um.",
+      "Pesquisa: NPS e CSAT criados uma vez e disparados em lote para vários clientes, com sincronização das respostas, visão consolidada da carteira, visão por cliente e exportação.",
+      "Dados de uso: coleta do uso real de cada instância (atendimentos por canal, presença de agentes, grupos e bots), com histórico por dia, semana e mês. É o que popula as informações de cada cliente e gera os alertas para gerentes de contas e diretoria.",
+      "Nível UAW: indicador de aderência do cliente à plataforma, de 0 a 100, em cinco faixas de maturidade, que dá nome ao produto.",
+      "Comunicação com a base: banners e novidades publicados nas instâncias dos clientes a partir do UAW, apoiando a comunicação de marketing.",
+      "Acesso por papel e por módulo, para que cada área veja e opere só o que lhe cabe.",
+      "A construção em si: especificação técnica por fatia, desenvolvimento com agentes de IA, teste e revisão antes de cada entrega, e o deploy em produção em setembro de 2026.",
+      "Primeiro retrato de CSAT da implantação, medido pelo UAW: em outubro, 198 notas de 56 empresas, média 3,3 de 5. É uma linha de base, não uma vitória: a pesquisa foi ativada em 26/10, e as justificativas (ligação caindo, sistema travando, mensagem que não chega) viraram a lista de melhorias priorizadas."
+    ],
+    "mudou": "O UAW virou a ferramenta onde a empresa inteira trabalha o dado do cliente: são 30 usuários, da diretoria a CSM, projetos, suporte e engenharia, sobre a base completa de 141 clientes cadastrados. O ganho é de eficiência: tudo o que se sabe de um cliente, do uso real à saúde da conexão, às pesquisas e ao nível de aderência, está numa tela só, e não espalhado em uma instância por cliente. O dado de uso coletado popula as informações de cada conta e gera alertas para os gerentes de contas e para a diretoria, e o produto passou a apoiar a comunicação de marketing com a base. E o caminho do primeiro commit à produção levou cerca de sete semanas, com um PM escrevendo a maior parte do código junto com agentes de IA. O primeiro CSAT de implantação lido pelo UAW (198 notas, 56 empresas, média 3,3 de 5 em outubro) serve de linha de base: mostra onde a experiência pesa, e não um resultado a comemorar.",
+    "escolhas": [
+      "Web e multiusuário, não um app local. A documentação original previa um aplicativo desktop com banco local. Troquei, junto com o gerente de engenharia e registrado em decisão de arquitetura, por uma aplicação web com banco compartilhado (Nuxt, NestJS e Supabase): o dado coletado por uma pessoa precisa servir à empresa inteira, e não ficar na máquina de quem sincronizou. O custo foi assumir servidor, deploy e, logo depois, login com permissão por papel, que estava fora do escopo da primeira versão e eu trouxe para dentro.",
+      "Guardar o histórico em vez de ler a instância ao vivo. A primeira versão consultava a instância do cliente a cada tela aberta. Isso responde \"como está agora\", mas não \"como estava no mês passado\", e comparar dois períodos custaria duas leituras caras. Separei coleta e leitura: a coleta traz o uso para o banco do UAW, e a tela só lê o que já está lá. Medido: coletar 60 dias de duas empresas levou 4,8 s, e ler o período da base inteira depois disso, 0,9 s. O preço foi a mediana passar a ser aproximada, e a tela diz isso em vez de esconder.",
+      "Quem declara o Nível UAW é quem fala com o cliente. O indicador de aderência é declarado por Produto, Customer Success e Comercial, que conhecem o uso de relatórios, integrações e IA de cada conta. A diretoria lê, mas não declara: ler e declarar viraram permissões separadas justamente por isso.",
+      "Velocidade de IA sem pular a etapa que pega o erro. Escrevi a maior parte do código com agentes de IA (Claude Code), mas cada fatia nasceu de uma especificação técnica e passou por teste e revisão de código antes de subir. Agente que escreve e se aprova na mesma passada sempre aprova."
+    ],
+    "galeria": [
+      {
+        "arquivo": "uaw-01-csat-implantacao.webp",
+        "legenda": "Análise do CSAT de Implantação de outubro, com nomes de clientes ocultos: 198 notas de 56 empresas, média 3,3 de 5. Prova que o UAW já mede a experiência da base e trata o número como ponto de partida."
+      }
+    ]
+  },
+  {
+    "slug": "weon-product-ops",
+    "tipo": "weon",
+    "data": "2026-11-02",
+    "area": "Product Analytics",
+    "titulo": "Produto medido toda semana",
+    "titulo_longo": "Produto medido toda semana: uso, iniciativas e sinais do suporte",
+    "resumo": "Uso real (GA4), iniciativas e chamados lidos juntos para priorizar com dado.",
+    "chamada": "Montei a rotina que liga o uso real do WeON (GA4), o portfólio de iniciativas e os chamados de suporte, para que priorização deixe de ser opinião e passe a ser leitura semanal.",
+    "capa": "weon-03-uso-semanal-ga4.webp",
+    "chips": [
+      "14.965 MAU",
+      "62 clientes medidos",
+      "46 iniciativas"
+    ],
+    "numeros": [
+      {
+        "value": "14.965",
+        "label": "usuários ativos no mês (MAU, GA4)"
+      },
+      {
+        "value": "6.742",
+        "label": "usuários ativos na semana (WAU)"
+      },
+      {
+        "value": "1.875",
+        "label": "usuários ativos por dia (DAU médio)"
+      },
+      {
+        "value": "62",
+        "label": "clientes com uso medido"
+      },
+      {
+        "value": "46",
+        "label": "iniciativas no portfólio WeON"
+      }
+    ],
+    "contexto": "O WeON tem dezenas de clientes, cada um com a própria instância, e a priorização chegava por quem falava mais alto: pedido comercial, chamado urgente, intuição. Faltava um retrato recorrente de quanto o produto é usado, onde o usuário trava e o que o suporte está dizendo, e faltava um lugar onde cada demanda virasse iniciativa com motivo declarado.",
+    "entregas": [
+      "Relatório semanal de uso do WeON a partir do GA4: DAU, WAU, MAU, sessões, novos usuários, funcionalidades que subiram e caíram, funis e lacunas registradas.",
+      "Portfólio de 46 iniciativas do WeON no Product Hub, cada uma com tipo, prioridade, status e squad (Core ou Growth), com tickets anonimizados nas imagens.",
+      "Iniciativa de observabilidade de status por rota (voz e WhatsApp), originada da análise de 19 chamados de suporte, para sair da detecção reativa e detectar gaps de provedor de forma proativa."
+    ],
+    "mudou": "A conversa de prioridade passou a começar por um número que sai do produto toda semana: 14.965 usuários no mês, 6.742 na semana e 1.875 por dia, em 62 clientes. Demandas soltas viraram um portfólio de 46 iniciativas com motivo declarado, e o suporte passou a alimentar o roadmap com padrões, não só com urgências. Ainda não tenho número de impacto das iniciativas que saíram dessa rotina; esse é o próximo passo de medição.",
+    "escolhas": [
+      "Leitura semanal em vez de dashboard. Um painel mostra número; um relatório semanal obriga a explicar a variação. Cada semana compara com a anterior, separa queda de coleta de queda de uso real e registra as lacunas de dado em vez de escondê-las.",
+      "Hipótese não é conclusão. Quando o DAU caiu 15% numa semana de feriado, o relatório registrou o calendário como hipótese a confirmar, não como causa, porque o dado ainda não tinha série diária para provar.",
+      "Chamado vira iniciativa. Em vez de tratar suporte só como fila, analisei os chamados com o PM de Core e transformei padrões em iniciativas, como a observabilidade de status por rota, que nasceu de 19 chamados sobre falhas de provedor."
+    ],
+    "galeria": [
+      {
+        "arquivo": "weon-03-uso-semanal-ga4.webp",
+        "legenda": "Relatório semanal de uso: leitura da semana, placar com DAU, WAU, MAU e sessões e lacunas registradas. Prova que o uso é lido toda semana, com hipótese separada de fato."
+      },
+      {
+        "arquivo": "weon-01-iniciativas-weon.webp",
+        "legenda": "Portfólio de iniciativas do WeON, com tickets e nomes anonimizados. Prova que demanda vira iniciativa com tipo, prioridade e status."
+      },
+      {
+        "arquivo": "weon-02-iniciativa-observabilidade-rota.webp",
+        "legenda": "Iniciativa de observabilidade por rota, nascida de 19 chamados de suporte. Prova a ponte entre suporte e roadmap."
+      }
+    ]
+  },
+  {
+    "slug": "integration-hub",
+    "tipo": "weon",
+    "data": "2026-06-12",
+    "area": "Plataforma",
+    "titulo": "Integrações sem fila de engenharia",
+    "titulo_longo": "Ecossistema de automações e webhooks",
+    "resumo": "Abrimos automações e webhooks para conectar sistemas sem uma sprint por cliente.",
+    "chamada": "Com o time de engenharia, eliminamos o gargalo de integrações customizadas que aparecia como motivo recorrente de churn, abrindo caminho para parceiros entrarem sem depender de sprint dedicada.",
+    "capa": "integrations.webp",
+    "chips": [
+      "RD Station",
+      "Pipedrive",
+      "Webhooks"
+    ],
+    "numeros": [],
+    "contexto": "Cada nova integração com um CRM de mercado (RD Station, Pipedrive e similares) exigia uma sprint de engenharia dedicada. Isso criava três problemas ao mesmo tempo: uma fila de integrações que só crescia, clientes esperando semanas para conectar o WeON ao stack que já usavam, e contas que desistiam antes de chegar a vez delas. Pior, cada conector customizado virava dívida permanente de manutenção, então o custo não terminava no release. Na prática, a engenharia era o gargalo de entrada de todo cliente novo. A pergunta que coloquei não foi qual integração construir em seguida, e sim como o produto deixa de ser o gargalo.",
+    "entregas": [
+      "Módulo de Automações: o usuário configura gatilho e ação sem escrever código, eliminando o input manual de dados entre sistemas",
+      "Webhooks de Entrada: endpoints públicos que permitem a qualquer sistema externo acionar ações dentro do WeON, sem conector dedicado",
+      "UX e documentação desenhadas para o cliente concluir a configuração sozinho, sem abrir chamado no suporte"
+    ],
+    "mudou": "Integrações saíram da lista de motivos de churn que o time de CS trazia das conversas de renovação. Parceiros que antes esperavam a fila da engenharia passaram a ativar sozinhos, em alguns casos no mesmo dia em que pediram. O efeito colateral foi de retenção: cliente que amarra o próprio fluxo de trabalho no produto não troca de fornecedor sem custo. Do lado de dentro, a engenharia parou de ser convocada a cada cliente novo e voltou a tocar roadmap.",
+    "galeria": []
+  },
+  {
+    "slug": "whatsapp-campaigns",
+    "tipo": "weon",
+    "data": "2026-06-12",
+    "area": "Growth",
+    "titulo": "Campanhas que saem da planilha",
+    "titulo_longo": "Motor de campanhas no WhatsApp",
+    "resumo": "Levamos a operação manual para cadências de WhatsApp segmentadas por tag.",
+    "chamada": "Construímos o motor de mensageria que tirou o time comercial da planilha. Quem antes copiava número a número passou a disparar régua segmentada por tag.",
+    "capa": "campaigns.webp",
+    "chips": [
+      "WhatsApp",
+      "Segmentação por tag"
+    ],
+    "numeros": [],
+    "contexto": "A abordagem comercial dependia de planilha exportada e cópia manual, contato por contato, dentro do WhatsApp. Cada hora gasta digitando número era hora não gasta vendendo, e o timing, que em conversão B2B é variável crítica, se perdia no meio do processo manual. Time comercial que performa roda cadência, e cadência manual não se sustenta quando a base cresce. A pergunta era como transformar essa rotina em algo que o próprio time comercial configura, sem depender da engenharia a cada campanha.",
+    "entregas": [
+      "Motor de mensageria em massa com gatilho de comportamento: o contato entra no segmento e passa a receber a régua automaticamente",
+      "Integração com a API oficial do WhatsApp respeitando limites de cadência e templates aprovados",
+      "Painel onde o time de growth cria ações segmentadas por tag do CRM, sem passar por engenharia a cada campanha"
+    ],
+    "mudou": "A primeira hora do dia do time comercial deixou de ser copiar contato. A mensageria virou ativo configurável em vez de tarefa humana repetida: quem entra no time hoje monta e dispara uma campanha em minutos, sem semanas de treinamento e sem abrir chamado para a engenharia. E a segmentação por tag cobrou o preço no lugar certo, porque campanha só funciona com CRM limpo, o que transformou higiene de dado em hábito do time em vez de recomendação.",
+    "galeria": []
+  },
+  {
+    "slug": "crm-redesign",
+    "tipo": "weon",
+    "data": "2026-06-12",
+    "area": "Experiência",
+    "titulo": "De omnichannel a CRM",
+    "titulo_longo": "Redesign para reposicionar como CRM",
+    "resumo": "Reposicionamos o produto pela arquitetura de informação e pelo histórico unificado.",
+    "chamada": "Reposicionamos o produto de \"plataforma omnichannel\" para \"CRM\" sem reescrever o backend. A mudança de categoria veio pela arquitetura de informação, não por features novas.",
+    "capa": "crm.webp",
+    "chips": [
+      "Arquitetura de informação",
+      "Histórico unificado"
+    ],
+    "numeros": [],
+    "contexto": "A plataforma carregava o estigma de ser \"só atendimento omnichannel\" no olhar do mercado. Comercial precisava entrar em RFP de CRM e era barrada na primeira pergunta. O reflexo natural (começar a construir features de CRM) era caro, lento e provavelmente o tipo errado de resposta. A pergunta de produto que coloquei foi: o problema é falta de funcionalidade, ou falta de leitura da funcionalidade que já existe?",
+    "entregas": [
+      "Pipeline de vendas visual (kanban) construído sobre a base de dados existente, sem reescrever modelo",
+      "Histórico de cliente unificado por contato, antes fragmentado por canal de origem",
+      "Arquitetura de informação reformulada: vocabulário, navegação e hierarquia de tela alinhadas ao mental model de quem vende, não de quem só atende",
+      "Design System aprofundado para sustentar a nova hierarquia visual sem fragmentar o produto"
+    ],
+    "mudou": "O produto passou a ser aceito em conversas comerciais de CRM que antes travavam na primeira pergunta. Do lado de quem já usava, a migração não gerou rejeição, porque o fluxo diário de atendimento continuou de pé e ganhou camadas em vez de ser substituído. O ganho maior não foi de funcionalidade, foi de categoria: o WeON passou a ser avaliado ao lado de plataformas de CRM, e não mais de ferramentas de atendimento.",
+    "escolhas": [
+      "Avaliamos reescrever módulos como CRM nativo, partindo de pipeline de vendas, mas descartamos: 12+ meses de dev, e o cliente queria entrar em RFP no mesmo trimestre.",
+      "Considerei só rebrand de UI sem mexer em arquitetura, mas descartei: marketing detectaria, e a percepção de upgrade duraria um release.",
+      "Escolhi tratar como problema de Arquitetura de Informação, não de feature: reorganizar o que já existia (conversas, contatos, tags) na linguagem de CRM, e adicionar pipeline kanban como camada nova, não como módulo paralelo."
+    ],
+    "galeria": [
+      {
+        "arquivo": "weon-contato.webp",
+        "legenda": "Perfil de contato com histórico unificado: WhatsApp, voz, chat e análise de IA na mesma linha do tempo, antes fragmentados por canal de origem."
+      }
+    ]
+  },
+  {
+    "slug": "pm-hub",
+    "tipo": "produtos",
+    "data": "2026-06-12",
+    "area": "IA e produto",
+    "titulo": "Product Hub",
+    "titulo_longo": "Product Hub",
+    "resumo": "Agentes de IA organizam pesquisa, decisões e entregas para sustentar minha operação de PM solo.",
+    "chamada": "O lugar central onde mapeio todos os produtos que conduzo: iniciativas com progresso, árvore de documentos e PRDs, quadro de tarefas com papéis de agente, estúdio de protótipos no lugar do Figma e um MCP para os agentes criarem produtos, docs e telas.",
+    "capa": "pm-hub.webp",
+    "chips": [
+      "26 produtos",
+      "23 iniciativas",
+      "409 tarefas"
+    ],
+    "numeros": [
+      {
+        "value": "26",
+        "label": "produtos mapeados no hub"
+      },
+      {
+        "value": "23",
+        "label": "iniciativas no Product Hub"
+      },
+      {
+        "value": "409",
+        "label": "tarefas registradas"
+      },
+      {
+        "value": "115",
+        "label": "tarefas concluídas"
+      },
+      {
+        "value": "52/77",
+        "label": "etapas do estúdio de protótipos"
+      }
+    ],
+    "contexto": "Sou o único PM da WeON, com produto em produção e clientes pagantes, e ao mesmo tempo toco produtos próprios. O trabalho de produto ficava espalhado: PRD num editor, tarefas noutro, protótipo no Figma, métrica no GA4, decisão na memória. Com agentes de IA escrevendo boa parte do trabalho, o problema piorou: cada agente começava do zero, sem saber qual era a iniciativa, o que já tinha sido decidido nem onde guardar o que produziu. A pergunta deixou de ser como escrever mais rápido e passou a ser onde o trabalho de produto mora, para que pessoas e agentes leiam e escrevam no mesmo lugar.",
+    "diagrama": "pm-solo-atalhos",
+    "solucao": "Hoje o Product Hub é esse lugar. Cada produto tem iniciativas com status, prioridade, metas e progresso por etapas; uma árvore de documentos com PRDs, specs, pesquisas e relatórios; um quadro de tarefas onde cada card tem código, responsável e papel de agente; e um estúdio de protótipos com camadas, frames desktop e mobile e modo protótipo, que substitui o Figma na prototipação e no repasse para o dev. Por cima disso roda um MCP: os agentes (Claude Code, Codex) criam produtos, documentos, tarefas e telas direto no hub, e o changelog registra cada versão publicada.",
+    "processo": [
+      "Tratei a iniciativa como a unidade de trabalho. Tudo se pendura nela: o porquê (objetivo, metas de negócio, impacto no usuário), os documentos vinculados, as tarefas e as telas. Sem isso, um agente que entra numa tarefa não sabe para que ela existe.",
+      "Montei a árvore de documentos por produto, com tipo e status (rascunho, em revisão), para PRD, spec técnica, benchmark e relatório viverem ao lado da iniciativa que os gerou, e não numa pasta solta.",
+      "Modelei o quadro de tarefas com papéis de agente e colunas que mostram onde o trabalho espera por mim (aguardando decisão, aguardando teste). O gargalo de um PM solo trabalhando com agentes é a revisão humana, e o quadro deixa isso visível.",
+      "Construí o estúdio de protótipos para sair do Figma: canvas com páginas, camadas, frames desktop e mobile e modo protótipo, montado a partir dos componentes do design system. A iniciativa do estúdio está documentada no próprio hub e já tem 52 de 77 etapas concluídas.",
+      "Abri o hub para os agentes via MCP. Em vez de colar contexto em cada conversa, o agente lê a iniciativa, cria o documento, abre a tarefa e desenha a tela pelo MCP, e o que ele produz fica rastreável no mesmo lugar onde eu reviso.",
+      "Mantive um changelog público do próprio produto: cada versão diz o que foi adicionado, melhorado, corrigido ou removido, o que me obriga a fechar o ciclo de cada entrega em vez de só acumular código."
+    ],
+    "resultados": "O hub virou a forma como opero: 26 produtos mapeados, 23 iniciativas no Product Hub, 409 tarefas registradas e 115 já concluídas, todas criadas por mim ou pelos agentes no mesmo lugar. O estúdio de protótipos, a iniciativa mais longa, está em 52 de 77 etapas, e o ganho principal não é velocidade, é rastreabilidade: dá para abrir uma iniciativa e ver por que ela existe, o que foi decidido, quais tarefas saíram dela e como a tela ficou. O limite é honesto: é uma ferramenta que construo para mim e para a WeON, sem base de usuários externa.",
+    "galeria": [
+      {
+        "arquivo": "pm-hub-01-iniciativas-lista.webp",
+        "legenda": "Iniciativas do Product Hub: cada frente com tipo, prioridade e status, as que usam IA marcadas. Prova que o roadmap vive como dado, não como slide."
+      },
+      {
+        "arquivo": "pm-hub-02-iniciativa-estudio.webp",
+        "legenda": "A iniciativa do estúdio de protótipos: descrição, por que existe e a meta de negócio (sair do Figma em 90 dias após o handoff). Prova que cada entrega nasce com um porquê declarado."
+      },
+      {
+        "arquivo": "pm-hub-04-quadro-tarefas-agentes.webp",
+        "legenda": "Quadro de tarefas com código, prioridade e responsável, incluindo as colunas que esperam por mim. Prova onde o trabalho com agentes realmente trava: na revisão humana."
+      },
+      {
+        "arquivo": "pm-hub-05-estudio-prototipo-register-life.webp",
+        "legenda": "Estúdio de protótipos com a landing do Register Life em desktop e mobile, camadas e modo protótipo. Prova que a prototipação já roda dentro do hub, sem Figma."
+      },
+      {
+        "arquivo": "pm-hub-06-arvore-docs-prd.webp",
+        "legenda": "Documentos do produto: PRDs, specs técnicas e benchmarks com status. Prova que a decisão fica escrita ao lado da entrega."
+      },
+      {
+        "arquivo": "pm-hub-08-novidades.webp",
+        "legenda": "Changelog do hub: 206 versões e 1.117 mudanças registradas, cada uma dizendo o que entrou e por quê. Prova cadência de entrega contínua."
+      },
+      {
+        "arquivo": "ph-funcionalidade.webp",
+        "legenda": "Perfil de uma funcionalidade: o PRD que a definiu, os chamados que ela gerou e as métricas de uso na mesma tela. É onde decisão, entrega e evidência se encontram."
+      }
+    ]
+  },
+  {
+    "slug": "register-life",
+    "tipo": "produtos",
+    "data": "2026-05-21",
+    "area": "Rotina e hábitos",
+    "titulo": "Register Life",
+    "titulo_longo": "Register Life",
+    "resumo": "Tarefas, hábitos e métricas num só fluxo, com menos esforço para registrar e manter a constância.",
+    "chamada": "Um sistema pessoal que junta tarefas, rotinas e métricas num fluxo só, desenhado em cima da pergunta que me fazia abandonar todos os outros: quanto custa registrar.",
+    "capa": "register-life.webp",
+    "chips": [
+      "Kanban + rotinas",
+      "Streaks entre módulos",
+      "Offline primeiro"
+    ],
+    "numeros": [],
+    "contexto": "Eu tentava sustentar três coisas ao mesmo tempo: uma rotina de estudos, hábitos de saúde e a lista de tarefas do dia. Cada uma vivia num app diferente, e o custo não era a assinatura, era o atrito de abrir três lugares para responder uma pergunta simples, o que eu preciso fazer agora e como está minha constância. O padrão se repetia: a disciplina durava algumas semanas, um dos apps parava de ser aberto e, quando eu percebia, tinha perdido justamente o histórico que dava sentido ao esforço. O problema não era falta de ferramenta, era histórico partido em três.",
+    "solucao": "O Register Life junta tarefa, rotina e métrica no mesmo fluxo. As tarefas rodam num Kanban que a pessoa configura, as rotinas recorrentes se regeneram sozinhas em vez de depender de recriação manual, e as métricas se atualizam a partir do que foi concluído, não do que foi planejado. A camada de constância atravessa os módulos: manter a sequência vale tanto para estudo quanto para exercício, porque o que eu queria medir era regularidade, não volume. O app funciona offline e sincroniza quando a rede volta, condição para ser usado no instante em que a tarefa acontece, que raramente é o instante em que se está sentado na frente do computador.",
+    "processo": [
+      "Comecei pelo que eu abandonava, não pelo que eu queria ter. Mapeei em que semana cada tentativa anterior de organização morria e o que acontecia ali. A resposta recorrente era o custo de registrar, não a falta de recurso, e isso virou a regra do produto: registrar precisa custar menos do que a própria tarefa.",
+      "Escolhi a sequência (streak) como métrica principal, em vez de produtividade acumulada. Total de horas premia quem já vai bem; sequência premia quem voltou hoje depois de falhar ontem, que é exatamente o comportamento que eu precisava sustentar.",
+      "Deixei o Kanban configurável em vez de fixo, porque estudo, casa e trabalho não têm o mesmo ciclo de vida, e impor um fluxo único obrigaria a pessoa a adaptar a rotina ao app em vez do contrário.",
+      "Tratei offline como requisito, não como melhoria futura. Se o registro depende de conexão, ele é adiado, e registro adiado é registro perdido.",
+      "Construí sobre Supabase com regra de acesso por linha desde o início, porque é dado de rotina pessoal e de saúde. Tratar isso como conteúdo comum seria irresponsável mesmo num projeto de uso próprio.",
+      "Quando a ideia de um assistente de RH amadureceu, ela não virou produto próprio: entrou como módulo Carreira do Register Life, com 1:1, PDI e um estúdio de LinkedIn. A IA conversa pelo MCP em vez de rodar no app, então não existe chave de modelo no navegador, e uma única base de provas de carreira alimenta post, currículo e entrevista, para o número de um nunca contradizer o do outro."
+    ],
+    "resultados": "É o sistema que eu uso de fato, e num projeto pessoal essa é a validação que importa: sobreviveu à fase em que a novidade passa. O ganho de produto foi entender na prática a diferença entre uma métrica que informa e uma que muda comportamento, e esse aprendizado foi direto para o trabalho. Como produto para terceiros, o que existe hoje é um MVP com fluxo completo e sem base de usuários além de mim, então trato como laboratório, não como negócio validado.",
+    "galeria": []
+  },
+  {
+    "slug": "playnite-hub",
+    "tipo": "produtos",
+    "data": "2026-08-22",
+    "area": "Biblioteca de jogos",
+    "titulo": "Playnite Hub",
+    "titulo_longo": "Playnite Hub",
+    "resumo": "Biblioteca, horas jogadas e saves dos meus aparelhos reunidos numa conta.",
+    "chamada": "Um site que reúne biblioteca, horas jogadas e saves de todos os aparelhos numa conta só, para a jogatina deixar de ser contada em pedaços por máquina. É o projeto em que eu decido, construo e uso.",
+    "capa": "playnite-hub.webp",
+    "chips": [
+      "1.462 jogos, 2 aparelhos",
+      "Sessão somada por aparelho",
+      "PT · EN · ES"
+    ],
+    "numeros": [],
+    "contexto": "Jogo em duas máquinas, um PC e um portátil, e uso o Playnite para reunir as bibliotecas das várias lojas numa interface só. O problema é que o Playnite é um programa de desktop: cada instalação guarda o próprio histórico, no próprio disco. Na prática isso significa que o mesmo jogo tem duas contagens de hora que nunca se somam, que o fim do ano produz dois relatórios parciais e nenhum verdadeiro, que o save fica preso na máquina em que foi feito, e que consultar a biblioteca no celular, na fila do mercado, simplesmente não existe como possibilidade. Eu já tinha atacado pedaços disso com extensões dentro do próprio Playnite, inclusive uma retrospectiva anual que publiquei para a comunidade, e foi aí que o teto ficou claro: extensão enxerga a máquina onde roda, e o problema era justamente o que acontece entre máquinas.",
+    "diagrama": "playnite-hub-dores",
+    "solucao": "O Playnite Hub tira a biblioteca do disco e coloca numa conta. Cada aparelho tem a própria chave, gerada no site e colada na extensão, e manda para o hub a biblioteca e as sessões que o Playnite já registrava ali; o servidor guarda a parte de cada aparelho separada e soma. O que aparece no site é uma biblioteca única, com perfil por jogo, histórico sessão a sessão dividido por aparelho, retrospectiva do ano, tier list exportável, lista de desejos com preço e data de lançamento acompanhados sozinhos, e um cofre onde os saves de uma máquina ficam ao alcance da outra. Abre no computador, no tablet e no celular, em português, inglês e espanhol.",
+    "processo": [
+      "Escolhi a referência pelas lacunas dela, não pelo que ela fazia bem. O Your Gamer Profile monta um perfil de gamer bonito, e as três coisas que ele não faz viraram o meu produto: ele não mostra sessão, ele repete o mesmo jogo uma vez por loja em vez de tratar como jogo único, e ele não devolve nada para o programa de origem. Copiar o que a referência acerta é fácil, mas o espaço do produto estava no que ela deixa de fora.",
+      "Construí o visual inteiro antes de existir servidor, banco ou login. O app lia um arquivo gerado do que o Playnite deixa legível em disco, e só depois de as telas estarem decididas eu escrevi schema, autenticação e sincronismo. Eu não sabia até onde ia levar o projeto, e desenhar banco para uma tela que ainda pode mudar é o tipo de trabalho que se joga fora inteiro.",
+      "Campo que a fonte não sabe informar aparece vazio, com aviso, e nunca preenchido por estimativa. Gênero, status de conclusão e plataforma ficavam de fora enquanto a extensão não os enviava. Preencher no chute deixaria a tela bonita e a biblioteca mentirosa, e ninguém confere mil e quatrocentos jogos para descobrir onde está o erro.",
+      "Tratei cada aparelho como autoridade sobre a própria parte, com o servidor apenas somando. Isso resolve três coisas de uma vez: reenviar o mesmo lote não dobra hora nenhuma, dá para revogar a chave do portátil sem derrubar o PC, e o gráfico consegue mostrar quanto de cada jogo foi em cada máquina, que é a informação que eu queria desde o começo.",
+      "Transferi as capas de responsabilidade da pessoa para o sistema depois de medir o tamanho real do buraco: de mil quatrocentos e sessenta e dois jogos, mil cento e vinte e cinco estavam sem capa, quase todos de emulação, que nenhuma loja conhece. Existia um botão em Configurações para buscar arte, e um botão que a pessoa precisa descobrir e apertar é a nossa falha entregue de presente para ela. A busca virou rotina noturna do servidor, com credencial do produto.",
+      "Defini a fronteira do que é pago pela regra mais simples que consegui defender: guardar save custa, reaver o que já é seu não. Listar, baixar e restaurar continuam abertos mesmo com o plano vencido. Uma assinatura que sequestra o backup da pessoa quando ela para de pagar resolve a conversão de curto prazo e destrói a única coisa que faz alguém confiar anos de save a um serviço de terceiro.",
+      "Coloquei celular e tablet como requisito, não como polimento, porque descobri usando que abaixo de mil e vinte e quatro pixels o aplicativo simplesmente não tinha navegação: quem abrisse no celular chegava numa tela sem saída. Virou barra de cima, gaveta e barra de baixo, com alvo de toque mínimo garantido por regra de estilo em vez de disciplina tela a tela.",
+      "Descontinuei a minha própria extensão de retrospectiva quando o hub passou a fazer o mesmo melhor. Ela continua instalada e funcionando para quem já a tem, com aviso claro no repositório de para onde ir e por quê. Manter dois lugares fazendo a mesma leitura, um deles condenado a enxergar só metade das horas, seria confortável para mim e confuso para quem usa."
+    ],
+    "resultados": "O hub está no ar com a biblioteca dos dois aparelhos entrando sozinha pela extensão, e a pergunta que originou o projeto passou a ter resposta: quanto eu joguei disso, somando tudo. O ganho de produto que levo para o trabalho é sobre fronteira e sobre corte. Fronteira, porque decidir o que é pago numa regra que eu consigo explicar em uma frase valeu mais do que qualquer tabela de planos. E corte, porque descontinuar uma extensão que eu mesmo escrevi e publiquei foi mais difícil do que construir a próxima funcionalidade, e é exatamente o tipo de decisão que se paga caro para adiar. O limite continua honesto: a cobrança ainda não está ligada, a base de usuários hoje sou eu e quem eu convido, e a devolução das coleções para dentro do Playnite segue como direção, não como coisa pronta.",
+    "link": {
+      "url": "https://playnite-hub.web.app",
+      "label": "Ver o produto no ar"
+    },
+    "galeria": []
+  },
+  {
+    "slug": "palworld-card-game",
+    "tipo": "jogos",
+    "data": "2026-10-12",
+    "area": "Card game",
+    "estado": "Em testes",
+    "titulo": "Palworld Card Game",
+    "titulo_longo": "Palworld Card Game",
+    "resumo": "Um estudo em Godot sobre regras, tutorial e feedback visual no card game de Palworld.",
+    "chamada": "Uma versão digital do card game oficial de Palworld, feita em Godot para estudar regras, tutorial e interface de jogo de cartas.",
+    "capa": "palworld-card-game.webp",
+    "chips": [
+      "Regras oficiais do card game",
+      "28 duelistas no Duelo Livre",
+      "Windows, Android e controle"
+    ],
+    "numeros": [],
+    "contexto": "Eu queria entender, por dentro, como um jogo digital ensina alguém a jogar. Card game é um bom laboratório para isso: as regras são densas, cada carta muda o que pode acontecer e quem está começando se perde fácil. Reconstruir o card game oficial de Palworld foi a forma de participar da construção de um jogo de ponta a ponta, em vez de só jogar.",
+    "solucao": "O que mais me ensinou foi o onboarding. Montar o tutorial obrigou a decidir em que ordem cada mecânica aparece, o que explicar antes e o que deixar a pessoa descobrir jogando. A outra metade foi o feedback: a cada momento o jogador precisa saber o que está acontecendo e o que ele pode fazer agora. Por isso a mesa mostra o dano acumulado em cada Pal, as Souls disponíveis e usadas, as ações possíveis numa aba própria e as decisões no centro da tela, esperando resposta.",
+    "processo": [
+      "Implementar as regras oficiais me fez entender cada mecanismo por dentro: tamanho do baralho, cópias por carta, Souls, fases do turno e as interações entre efeitos. Cada regra ganhou um roteiro de teste.",
+      "Os testes foram a parte mais reveladora: jogar, travar, voltar e perceber que a regra estava certa no código mas invisível na tela.",
+      "O tutorial é uma partida roteirizada que apresenta uma mecânica por vez, do objetivo até a vitória.",
+      "O feedback vem também da animação: a invocação cresce com a raridade da carta, e ataque, dano e destruição têm resposta visual própria."
+    ],
+    "resultados": "O jogo está em testes, instalável no Windows e no Android. Mais do que o jogo em si, ficou o aprendizado de produto: regra correta não basta, o usuário precisa ver o que aconteceu e o que pode fazer em seguida. É a mesma pergunta que faço em qualquer interface.",
+    "galeria": [
+      {
+        "arquivo": "palworld-duelo-livre.webp",
+        "legenda": "Duelo Livre: 28 duelistas entre decks oficiais, campeões de torneio e listas da comunidade, com placar salvo."
+      },
+      {
+        "arquivo": "palworld-batalha.webp",
+        "legenda": "Mesa de combate com as regras oficiais: Souls, fases do turno e as decisões no centro da mesa."
+      },
+      {
+        "arquivo": "palworld-invocacao-rara.webp",
+        "legenda": "Invocação rara: cartas de raridade alta ganham uma cena em tela cheia com a ilustração."
+      },
+      {
+        "arquivo": "palworld-catalogo.webp",
+        "legenda": "Catálogo com busca e filtros por cor, tipo e custo, com o efeito completo em português ou inglês."
+      }
+    ]
+  },
+  {
+    "slug": "green-island-adventure",
+    "tipo": "jogos",
+    "data": "2026-10-12",
+    "area": "RPG e exploração",
+    "estado": "Em ideação",
+    "titulo": "Green Island Adventure",
+    "titulo_longo": "Green Island Adventure",
+    "resumo": "Conceito de RPG com exploração, cartas e progressão de Nen, inspirado em Hunter × Hunter.",
+    "chamada": "Um RPG 2D visto de cima, inspirado em Hunter × Hunter, com combate por turnos, cartas e progressão de Nen.",
+    "capa": "green-island-adventure.webp",
+    "chips": [
+      "RPG 2D em Godot",
+      "Seis categorias de Nen",
+      "Cartas e exploração"
+    ],
+    "numeros": [],
+    "contexto": "Projeto de fã, sem vínculo oficial com os titulares de Hunter × Hunter. A ideia nasceu de querer viver Greed Island como jogo: uma ilha onde cartas são a recompensa, a ferramenta e o objetivo, e onde a força do personagem vem do domínio do Nen.",
+    "solucao": "A ideia é um RPG para um jogador, offline, feito em Godot: criação de personagem com as seis categorias de Nen, tutorial que ensina Ten, Zetsu e Ren aos poucos, primeiro Hatsu liberado ao fim do tutorial, combate por turnos em posições fixas e cartas que se colecionam na exploração da ilha. O GDD separa o que já está decidido do que ainda é proposta de balanceamento.",
+    "galeria": []
+  },
+  {
+    "slug": "dimensions-x",
+    "tipo": "jogos",
+    "data": "2026-10-12",
+    "area": "Card game autoral",
+    "estado": "Em ideação",
+    "titulo": "Dimensions X",
+    "titulo_longo": "Dimensions X",
+    "resumo": "Três dimensões, criaturas e dados num card game de regras próprias ainda em construção.",
+    "chamada": "Um card game com regras autorais, em que três dimensões se enfrentam com criaturas, mágicas persistentes e sorte nos dados.",
+    "capa": "dimensions-x.webp",
+    "chips": [
+      "Regras autorais",
+      "Três dimensões, três decks",
+      "Ilustrações em anime"
+    ],
+    "numeros": [],
+    "contexto": "Depois de estudar regras de jogos que já existem, quis desenhar as minhas. Dimensions X começou como Codinome Hero e virou um card game original, onde a pergunta deixa de ser como reproduzir uma regra e passa a ser se ela é divertida.",
+    "solucao": "A ideia são três dimensões, Véu de Eldoria, Distrito Aurora e Nexo Ômega, cada uma com um deck de 40 cartas. Cada lado joga com até cinco criaturas e três mágicas persistentes, posições, energia e tributos, e a sorte entra por jokenpô e dados (d6, d10 e d20). As regras ainda estão sendo testadas: os valores são experimentais e a diversão ainda precisa ser provada em partidas reais.",
+    "galeria": []
+  }
+]

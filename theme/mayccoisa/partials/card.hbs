@@ -15,12 +15,12 @@
             {{/if}}
         </div>
 
-        <span class="tag">{{#if primary_tag}}{{> "icone-assunto" slug=primary_tag.slug}}{{primary_tag.name}}{{else}}Blog{{/if}}</span>
+        {{> categoria}}
         <h3>{{title}}</h3>
         <p>{{excerpt characters="130"}}</p>
         <div class="meta">
-            {{date format="D MMM YYYY" locale="pt-BR"}} <span aria-hidden="true">·</span>
-            {{reading_time minute="1 min de leitura" minutes="% min de leitura"}}
+            {{#match @root.relativeUrl "~^" "/en/"}}{{date format="D MMM YYYY" locale="en"}}{{else}}{{date format="D MMM YYYY" locale="pt-BR"}}{{/match}} <span aria-hidden="true">·</span>
+            {{#match @root.relativeUrl "~^" "/en/"}}{{reading_time minute="1 min read" minutes="% min read"}}{{else}}{{reading_time minute="1 min de leitura" minutes="% min de leitura"}}{{/match}}
         </div>
     </a>
 </article>

@@ -1,20 +1,35 @@
 <!DOCTYPE html>
-<html lang="{{@site.locale}}">
+{{!-- O idioma vem do endereço: tudo em /en/ é inglês. Os partials usam o mesmo teste.
+      O validador do Ghost reclama de @root.relativeUrl, mas é aviso: o tema funciona. --}}
+<html lang="{{#match @root.relativeUrl "~^" "/en/"}}en{{else}}{{@site.locale}}{{/match}}">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{{meta_title}}</title>
+    <title>{{#match @root.relativeUrl "/en/"}}{{@site.title}}{{else}}{{meta_title}}{{/match}}</title>
+    <meta name="theme-color" content="#0e0e12" />
+    {{!-- Aplica o tema escolhido antes da primeira pintura, para a tela não piscar --}}
+    <script>
+        try {
+            if (localStorage.getItem('tema') === 'claro') {
+                document.documentElement.setAttribute('data-theme', 'claro');
+                document.querySelector('meta[name="theme-color"]').content = '#fffdf6';
+            }
+        } catch (e) { /* sem armazenamento, fica o escuro */ }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=Jersey+15&display=swap" />
     <link rel="stylesheet" href="{{asset "css/main.css"}}" />
+    <link rel="stylesheet" href="{{asset "css/inicio.css"}}" />
 
+    {{#match @root.relativeUrl "/en/"}}<meta name="description" content="Articles, product cases and personal projects by Maycon Rocha, Product Manager." />{{/match}}
+    {{> idioma modo="link"}}
     {{ghost_head}}
     {{> analytics ga_id="G-LCXX21KYE6"}}
 </head>
 <body class="{{body_class}}">
-    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <a class="skip" href="#conteudo">{{#match @root.relativeUrl "~^" "/en/"}}Skip to content{{else}}Pular para o conteúdo{{/match}}</a>
 
     {{> header}}
 
@@ -25,6 +40,7 @@
     {{> footer}}
 
     <script src="{{asset "js/main.js"}}" defer></script>
+    <script src="{{asset "js/inicio.js"}}" defer></script>
     <script src="{{asset "js/busca.js"}}" defer></script>
     <script src="{{asset "js/lightbox.js"}}" defer></script>
     {{ghost_foot}}

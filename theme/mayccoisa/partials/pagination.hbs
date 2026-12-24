@@ -1,22 +1,22 @@
 {{#if pagination.pages}}
     {{#match pagination.pages ">" 1}}
-        <nav class="pager" aria-label="Paginação">
+        <nav class="pager" aria-label="{{#match @root.relativeUrl "~^" "/en/"}}Pagination{{else}}Paginação{{/match}}">
             {{#if pagination.prev}}
                 <a class="pager-link" href="{{page_url pagination.prev}}" rel="prev">
-                    <span aria-hidden="true">←</span> Mais recentes
+                    <span aria-hidden="true">←</span> {{#match @root.relativeUrl "~^" "/en/"}}Newer{{else}}Mais recentes{{/match}}
                 </a>
             {{else}}
-                <span class="pager-link is-off"><span aria-hidden="true">←</span> Mais recentes</span>
+                <span class="pager-link is-off"><span aria-hidden="true">←</span> {{#match @root.relativeUrl "~^" "/en/"}}Newer{{else}}Mais recentes{{/match}}</span>
             {{/if}}
 
-            <span class="pager-count">Página {{pagination.page}} de {{pagination.pages}}</span>
+            <span class="pager-count">{{#match @root.relativeUrl "~^" "/en/"}}Page {{pagination.page}} of {{pagination.pages}}{{else}}Página {{pagination.page}} de {{pagination.pages}}{{/match}}</span>
 
             {{#if pagination.next}}
                 <a class="pager-link" href="{{page_url pagination.next}}" rel="next">
-                    Mais antigos <span aria-hidden="true">→</span>
+                    {{#match @root.relativeUrl "~^" "/en/"}}Older{{else}}Mais antigos{{/match}} <span aria-hidden="true">→</span>
                 </a>
             {{else}}
-                <span class="pager-link is-off">Mais antigos <span aria-hidden="true">→</span></span>
+                <span class="pager-link is-off">{{#match @root.relativeUrl "~^" "/en/"}}Older{{else}}Mais antigos{{/match}} <span aria-hidden="true">→</span></span>
             {{/if}}
         </nav>
     {{/match}}

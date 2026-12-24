@@ -1,0 +1,26 @@
+{{!-- Uma linha da linha do tempo. O título de mês é posto por assets/js/inicio.js. --}}
+<article class="linha" data-tipos="{{> tipos}}" data-mes="{{date format="YYYY-MM"}}" data-mes-nome="{{#match @root.relativeUrl "~^" "/en/"}}{{date format="MMMM YYYY" locale="en"}}{{else}}{{date format="MMMM YYYY" locale="pt-BR"}}{{/match}}">
+    <time class="linha-data" datetime="{{date format="YYYY-MM-DD"}}">
+        <span class="linha-dia">{{date format="DD"}}</span>
+        <span class="linha-mes">{{#match @root.relativeUrl "~^" "/en/"}}{{date format="MMM YYYY" locale="en"}}{{else}}{{date format="MMM YYYY" locale="pt-BR"}}{{/match}}</span>
+    </time>
+
+    <div class="linha-capa">
+        {{#if feature_image}}
+            <img src="{{img_url feature_image size="m"}}" alt="" loading="lazy" width="600" height="338" />
+        {{else}}
+            {{> simbolo}}
+        {{/if}}
+    </div>
+
+    <div class="linha-texto">
+        {{> categoria}}
+        <h3><a class="linha-link" href="{{url}}">{{title}}</a></h3>
+        <p>{{excerpt characters="150"}}</p>
+        <ul class="rotulos">{{> rotulos}}</ul>
+    </div>
+
+    <span class="linha-seta" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </span>
+</article>

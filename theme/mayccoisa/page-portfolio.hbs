@@ -1,0 +1,73 @@
+{{!< default}}
+{{!-- Página /portfolio/: o Ghost usa este template na página de slug "portfolio".
+      Os cases vêm dos posts; experiência e competências, de partials/portfolio/. --}}
+<section class="wrap pf-topo">
+    <div class="pf-apresenta">
+        <h1>Maycon Rocha, <em>Product Manager.</em></h1>
+        <p>Trabalho com produto desde 2021, entre o atendimento omnichannel e a inteligência aplicada a dados de conversas. Comecei no design, passei por Product Owner e, no caminho, aprendi a construir com IA o que antes eu só especificava.</p>
+        <div class="pf-acoes">
+            <a class="botao botao-cheio" href="https://drive.google.com/file/d/1Qv8SVY0yPY_PABXSC_Ir0BVBxsa2U7Cb/view?usp=sharing" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+                Baixar CV
+            </a>
+            <a class="botao botao-contorno" href="https://www.linkedin.com/in/mayconrochaux" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="botao botao-contorno" href="#contato">Falar comigo</a>
+        </div>
+    </div>
+    <img class="pf-foto" src="{{asset "images/maycon.webp"}}" alt="Maycon Rocha" width="560" height="560" />
+</section>
+
+<section class="wrap pf-secao">
+    <header class="pf-cabeca">
+        <h2>Cases no WeON</h2>
+        <p>Decisões de produto com o contexto, a escolha e o que mudou.</p>
+    </header>
+    {{#get "posts" filter="slug:[uaw,ai-applied-to-weon]" order="featured desc" limit="2" include="tags" as |principais|}}
+        <div class="cases-grandes">{{#foreach principais}}{{> "portfolio/case"}}{{/foreach}}</div>
+    {{/get}}
+    {{#get "posts" filter="tag:weon+slug:-[uaw,ai-applied-to-weon]" order="published_at desc" limit="20" include="tags" as |demais|}}
+        <div class="cases-lista">{{#foreach demais}}{{> "portfolio/case"}}{{/foreach}}</div>
+    {{/get}}
+</section>
+
+<section class="wrap pf-secao">
+    <header class="pf-cabeca">
+        <h2>Como eu trabalho</h2>
+    </header>
+    <div class="pf-metodo">
+        <p>Trato cada iniciativa como hipótese: antes de discutir a solução, escrevo qual decisão de negócio ela precisa mudar e como vou saber se mudou.</p>
+        <p>O hábito vem da iniciação científica em Química e ficou ainda mais útil com IA, porque hoje dá para ir da hipótese ao produto funcionando em semanas, e o gargalo passou a ser escolher bem o que construir. Uso IA em todo o ciclo, do discovery ao código, com uma regra fixa: a IA propõe, eu decido, e nada entra num documento ou num produto sem uma origem que eu consiga mostrar.</p>
+    </div>
+</section>
+
+<section class="wrap pf-secao">
+    <header class="pf-cabeca">
+        <h2>Experiência</h2>
+    </header>
+    {{> "portfolio/experiencia"}}
+</section>
+
+<section class="wrap pf-secao">
+    <header class="pf-cabeca">
+        <h2>Competências</h2>
+        <p>Cada área com um case em que ela aparece.</p>
+    </header>
+    {{> "portfolio/competencias"}}
+</section>
+
+<section class="wrap pf-secao">
+    <header class="pf-cabeca">
+        <h2>Projetos próprios</h2>
+        <p>Produtos que construo e uso, e jogos em que experimento ideias.</p>
+    </header>
+    <div class="cases-lista">
+        {{#get "posts" filter="tag:produtos" order="published_at desc" limit="20" include="tags" as |produtos|}}
+            {{#foreach produtos}}{{> "portfolio/case"}}{{/foreach}}
+        {{/get}}
+        {{#get "posts" filter="tag:jogos" order="published_at desc" limit="20" include="tags" as |jogos|}}
+            {{#foreach jogos}}{{> "portfolio/case"}}{{/foreach}}
+        {{/get}}
+    </div>
+</section>
+
+{{> contato}}

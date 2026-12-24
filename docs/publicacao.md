@@ -26,6 +26,10 @@ Ghost local  →  scripts/exportar-estatico.mjs  →  dist-pages/  →  branch g
 ## Publicando uma atualização
 
 ```powershell
+# 0. Mudou o tema, um case ou uma página do repositório? Leve para o Ghost antes
+python scripts/preparar-previa.py --no-blog
+.\scripts\instalar-tema.ps1 -SemReiniciar
+
 # 1. Ghost rodando
 .\scripts\Iniciar-Blog.ps1 -SemAbrir
 
@@ -51,7 +55,7 @@ O MCP editorial em `mcp/` altera o Ghost pela Admin API. Rascunhos, publicaçõe
   busca própria em `assets/js/busca.js`, que lê os artigos do `rss.xml` e os projetos
   da página `/projetos/`, sem servidor. Abre pelo ícone de lupa, por `/` ou Ctrl+K.
 - **Painel `/ghost/`:** não é publicado. A edição continua só no Ghost local.
-- **RSS:** vira um arquivo único em `rss.xml`.
+- **RSS:** vira um arquivo único em `rss.xml`, e em `en/rss.xml` no inglês.
 - **Formulários e comentários:** não existem no tema, então nada quebra.
 
 ## Domínio

@@ -1,0 +1,16 @@
+# Prévia do site novo, separada do blog que está em uso.
+# Usa uma cópia do conteúdo em ghost/previa/, criada por scripts/preparar-previa.py.
+name: maykcoisa-previa
+services:
+  ghost:
+    image: ghost:6
+    ports:
+      - "127.0.0.1:2370:2368"
+    environment:
+      NODE_ENV: development
+      url: http://localhost:2370
+      database__client: sqlite3
+      database__connection__filename: /var/lib/ghost/content/data/ghost.db
+    volumes:
+      - ./previa:/var/lib/ghost/content
+      - ../theme/mayccoisa:/var/lib/ghost/content/themes/mayccoisa

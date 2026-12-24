@@ -1,0 +1,130 @@
+{{!-- Versão em inglês de partials/referencias/dados.hbs. Os campos são os mesmos;
+      referência nova entra nos dois arquivos. --}}
+<section class="ref-grupo" aria-labelledby="ref-skills">
+    <div class="ref-grupo-head">
+        <h2 id="ref-skills">Skills for AI agents</h2>
+        <span class="section-count">8 repositories</span>
+    </div>
+
+    {{> "referencias/item"
+        repo="mattpocock/skills" destino="https://github.com/mattpocock/skills" tipo_nome="Engineering"
+        oque="A collection of engineering skills for agents: TDD, code review, module design and pull requests."
+        onde="I adapted five of them for Product Hub: tdd, code-review, codebase-design, pr and writing for agents. Each skill carries the original credit and license."
+        porque="They are short, opinionated and make the agent follow a real workflow, not just generate code. You can adapt them piece by piece, without installing the whole package."}}
+
+    {{> "referencias/item"
+        repo="pmalliance/product-marketing-skills" destino="https://github.com/pmalliance/product-marketing-skills" tipo_nome="Product marketing"
+        oque="Product marketing skills: positioning, messaging, launch and sales material."
+        onde="It was the methodological base for my skills on launch plans, positioning and messaging, and sales enablement material."
+        porque="It brings method instead of generic text: positioning, a messaging house and launch stages. A good starting point for anyone doing PMM with AI."}}
+
+    {{> "referencias/item"
+        repo="coreyhaines31/marketingskills" destino="https://github.com/coreyhaines31/marketingskills" tipo_nome="Copy and conversion"
+        oque="Skills for marketing, copywriting and conversion optimization."
+        onde="I adapted the copy and conversion skills into the writing rules of my landing page skill."
+        porque="The copy rules are objective and measurable, easy to turn into a checklist. It helps you write a page that converts without falling into catchphrases."}}
+
+    {{> "referencias/item"
+        repo="nextlevelbuilder/ui-ux-pro-max-skill" destino="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" tipo_nome="UI and UX"
+        oque="A base of UX and interface rules and guidelines, in a format the agent can look up."
+        onde="I filtered the UX guidelines and used them as the base for my interface decisions and landing page sections. Out of the 119 rules, I left out the native mobile and performance ones."
+        porque="It has plenty of concrete usability rules already organized, which saves weeks of research. It is worth filtering for your context, as I did."}}
+
+    {{> "referencias/item"
+        repo="fatihaydost/brand-identity-skill" destino="https://github.com/fatihaydost/brand-identity-skill" tipo_nome="Brand and identity"
+        oque="A skill that puts together a brand identity: palette, typography, accessibility and website templates."
+        onde="I brought version 1.1.1, unedited, into my product brand skill, with the third-party license notices."
+        porque="It delivers the complete identity process, with a palette measured for contrast and a font catalog, not just inspiration. I didn't have to reinvent anything."}}
+
+    {{> "referencias/item"
+        repo="dvy1987/agent-loom" destino="https://github.com/dvy1987/agent-loom" tipo_nome="SVG and illustration"
+        oque="A collection of skills for agents, including one for creating SVG."
+        onde="I adapted the SVG craft to the hub's illustration system, with color from design system tokens and no animation by default."
+        porque="It gives the agent clear rules to draw SVG that doesn't look improvised: framing, stroke and weight. A good base for product illustration."}}
+
+    {{> "referencias/item"
+        repo="anthropics/skills" destino="https://github.com/anthropics/skills" tipo_nome="Official Anthropic"
+        oque="Anthropic's official repository of example skills, including the frontend-design one."
+        onde="The frontend-design skill went, with changes, into the gates of my landing page skill."
+        porque="It is the reference for how to write a skill well, from the people who make Claude. Just reading the format already improves your own skills."}}
+
+    {{> "referencias/item"
+        repo="ibelick/ui-skills" destino="https://github.com/ibelick/ui-skills" tipo_nome="UI and accessibility"
+        oque="Interface skills: improve UI, fix accessibility and animation performance."
+        onde="I installed the UI improvement, accessibility and motion performance ones in my skills harness."
+        porque="They focus on fixing real interface problems in short steps, instead of giving vague advice. They work well as a final screen review."}}
+</section>
+
+<section class="ref-grupo" aria-labelledby="ref-projetos">
+    <div class="ref-grupo-head">
+        <h2 id="ref-projetos">Projects and tools</h2>
+        <span class="section-count">5 repositories</span>
+    </div>
+
+    {{> "referencias/item"
+        repo="mtkennerly/ludusavi" destino="https://github.com/mtkennerly/ludusavi" tipo_nome="Save backup"
+        oque="Backup and restore for game saves, with a collaborative manifest of where each game keeps its files."
+        onde="It is the base of SaveVault. I started from a fork of it to build my save manager for PC games and emulators."
+        porque="It solves the hard problem, which is knowing where each game writes its save, and delivers that openly, maintained by the community. I only had to take care of the experience on top."}}
+
+    {{> "referencias/item"
+        repo="ThariqS/ai-newtab" destino="https://github.com/ThariqS/ai-newtab" tipo_nome="Claude Code"
+        oque="A new browser tab that Claude Code puts together like a daily paper, from what you follow."
+        onde="I made my own fork to test the concept, with the Newspaper and Portal reading modes."
+        porque="It shows a different way to use Claude Code: no API key, with the subscription you already have. A good starting point to see a local agent doing something useful every day."}}
+
+    {{> "referencias/item"
+        repo="JosefNemec/Playnite" destino="https://github.com/JosefNemec/Playnite" tipo_nome="Game library"
+        oque="A game library manager for multiple launchers, with support for extensions."
+        onde="My game library lives in it, and I wrote several extensions for it: Busca de Jogos Locais, Playnite Hub and Repack Hub."
+        porque="It brings Steam, GOG, emulators and standalone games into a single library, and the extension API is good to work with. If your games are scattered, it solves that."}}
+
+    {{> "referencias/item"
+        repo="godotengine/godot" destino="https://github.com/godotengine/godot" tipo_nome="Game engine"
+        oque="A free and open source game engine, 2D and 3D, with its own editor."
+        onde="I used it to make Palworld Card Game and Riftbound Card Game, for Windows and Android."
+        porque="It is light, opens fast, exports to several platforms, and the 2D side is great for card games. GDScript lets a prototype move without friction."}}
+
+    {{> "referencias/item"
+        repo="TryGhost/Ghost" destino="https://github.com/TryGhost/Ghost" tipo_nome="Publishing"
+        oque="A publishing platform in Node.js, with an editor, themes and an API."
+        onde="This blog. I write and edit in a local Ghost, with my own theme, and publish it as a static site on GitHub Pages."
+        porque="The editor is pleasant and the Handlebars theme system is simple to master. You can start with the default theme and replace it piece by piece."}}
+</section>
+
+<section class="ref-grupo" aria-labelledby="ref-libs">
+    <div class="ref-grupo-head">
+        <h2 id="ref-libs">Libraries</h2>
+        <span class="section-count">5 repositories</span>
+    </div>
+
+    {{> "referencias/item"
+        repo="TypeCellOS/BlockNote" destino="https://github.com/TypeCellOS/BlockNote" tipo_nome="Text editor"
+        oque="A block editor for React, in the style of Notion, built on top of ProseMirror."
+        onde="It is the document editor in Product Hub."
+        porque="It delivers a ready-made block editor, with a command menu and draggable blocks, that you can plug into a React application in little time."}}
+
+    {{> "referencias/item"
+        repo="excalidraw/excalidraw" destino="https://github.com/excalidraw/excalidraw" tipo_nome="Whiteboard and diagrams"
+        oque="A virtual whiteboard with a hand-drawn look, usable as a React component."
+        onde="It is in Product Hub, along with the Mermaid to Excalidraw converter, for boards and diagrams."
+        porque="The sketchy look takes the ceremony out of drawing a flow, and as an embedded component it works well inside another product."}}
+
+    {{> "referencias/item"
+        repo="clauderic/dnd-kit" destino="https://github.com/clauderic/dnd-kit" tipo_nome="Drag and drop"
+        oque="A drag and drop toolkit for React, modular and accessible."
+        onde="I used it in Playnite Hub and Register Life, to reorder lists and cards."
+        porque="Small, with no heavy dependencies and with keyboard support. It covers everything from the basics to a board with columns."}}
+
+    {{> "referencias/item"
+        repo="shadcn-ui/ui" destino="https://github.com/shadcn-ui/ui" tipo_nome="Interface components"
+        oque="Interface components that you copy into your code, instead of installing as a package."
+        onde="It is the component base for Register Life, on top of Radix and Tailwind, and for RH Copilot."
+        porque="The code stays in your repository, so you can change what you need without fighting the library. Good for starting fast without getting locked in."}}
+
+    {{> "referencias/item"
+        repo="microsoft/playwright" destino="https://github.com/microsoft/playwright" tipo_nome="Browser testing"
+        oque="Automation and end-to-end testing in Chromium, Firefox and WebKit."
+        onde="I use it in the tests for UAW at WeON."
+        porque="It is stable, has good debugging tools and runs the same test in several browsers. End-to-end tests stop being fragile."}}
+</section>

@@ -1,5 +1,5 @@
 {{#if destino}}
-    <a class="proj-link" href="{{destino}}" target="_blank" rel="noopener">{{destino_rotulo}} <span aria-hidden="true">↗</span><span class="visually-hidden"> ({{nome}}, abre em nova aba)</span></a>
+    <a class="proj-link" href="{{destino}}" target="_blank" rel="noopener">{{destino_rotulo}} <span aria-hidden="true">↗</span><span class="visually-hidden"> ({{nome}}, {{#match @root.relativeUrl "~^" "/en/"}}opens in a new tab{{else}}abre em nova aba{{/match}})</span></a>
 {{else}}
-    <span class="proj-nolink">Sem link público</span>
+    <span class="proj-nolink">{{#match @root.relativeUrl "~^" "/en/"}}No public link{{else}}Sem link público{{/match}}</span>
 {{/if}}

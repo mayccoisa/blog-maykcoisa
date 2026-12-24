@@ -16,6 +16,7 @@
     var mais = area.querySelector('.proj-more');
     var celular = window.matchMedia('(max-width: 620px)');
     var LIMITE = 3;
+    var ingles = document.documentElement.lang === 'en';
     var filtroAtual = 'todos';
     var expandido = false;
 
@@ -59,7 +60,9 @@
 
         if (recolher) {
             var resto = visiveis.length - LIMITE;
-            mais.textContent = 'Mostrar mais ' + resto + (resto === 1 ? ' projeto' : ' projetos');
+            mais.textContent = ingles
+                ? 'Show ' + resto + ' more ' + (resto === 1 ? 'project' : 'projects')
+                : 'Mostrar mais ' + resto + (resto === 1 ? ' projeto' : ' projetos');
             mais.hidden = false;
         } else {
             mais.hidden = true;
@@ -134,27 +137,8 @@
     });
 
     window.addEventListener('resize', function () {
-        if (window.innerWidth > 900) {
+        if (window.innerWidth > 960) {
             setOpen(false);
         }
     });
-})();
-
-/* A abertura só anima enquanto está visível na aba ativa. */
-(function () {
-    'use strict';
-    var intro = document.querySelector('.intro');
-    if (!intro || !intro.querySelector('.intro-words')) return;
-    var visible = true;
-    function update() {
-        intro.setAttribute('data-motion', !document.hidden && visible ? 'running' : 'paused');
-    }
-    if ('IntersectionObserver' in window) {
-        new IntersectionObserver(function (entries) {
-            visible = entries[0].isIntersecting;
-            update();
-        }).observe(intro);
-    }
-    document.addEventListener('visibilitychange', update);
-    update();
 })();

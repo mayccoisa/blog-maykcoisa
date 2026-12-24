@@ -1,0 +1,73 @@
+{{!< default}}
+{{!-- Página /en/portfolio/, versão em inglês de page-portfolio.hbs.
+      Os cases vêm dos posts; experiência e competências, de partials/portfolio/. --}}
+<section class="wrap pf-topo">
+    <div class="pf-apresenta">
+        <h1>Maycon Rocha, <em>Product Manager.</em></h1>
+        <p>Building products since 2021, between omnichannel customer service and AI applied to conversation data. I started in design, moved through Product Owner and, along the way, learned to build with AI what I used to only specify.</p>
+        <div class="pf-acoes">
+            <a class="botao botao-cheio" href="https://drive.google.com/file/d/1Qv8SVY0yPY_PABXSC_Ir0BVBxsa2U7Cb/view?usp=sharing" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+                Download CV
+            </a>
+            <a class="botao botao-contorno" href="https://www.linkedin.com/in/mayconrochaux" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="botao botao-contorno" href="#contato">Get in touch</a>
+        </div>
+    </div>
+    <img class="pf-foto" src="{{asset "images/maycon.webp"}}" alt="Maycon Rocha" width="560" height="560" />
+</section>
+
+<section class="wrap pf-secao">
+    <header class="pf-cabeca">
+        <h2>Cases at WeON</h2>
+        <p>Product decisions with the context, the choice and what changed.</p>
+    </header>
+    {{#get "posts" filter="slug:[uaw-one-view-of-every-account,xrm-from-conversation-to-decision]" order="featured desc" limit="2" include="tags" as |principais|}}
+        <div class="cases-grandes">{{#foreach principais}}{{> "portfolio/case"}}{{/foreach}}</div>
+    {{/get}}
+    {{#get "posts" filter="tag:en-weon+slug:-[uaw-one-view-of-every-account,xrm-from-conversation-to-decision]" order="published_at desc" limit="20" include="tags" as |demais|}}
+        <div class="cases-lista">{{#foreach demais}}{{> "portfolio/case"}}{{/foreach}}</div>
+    {{/get}}
+</section>
+
+<section class="wrap pf-secao">
+    <header class="pf-cabeca">
+        <h2>How I work</h2>
+    </header>
+    <div class="pf-metodo">
+        <p>I treat every initiative as a hypothesis: before discussing the solution, I write down which business decision it needs to change and how I will know it changed.</p>
+        <p>The habit comes from undergraduate research in Chemistry, and it got even more useful with AI, because today you can go from hypothesis to working product in weeks, and the bottleneck became choosing well what to build. I use AI across the whole cycle, from discovery to code, with one fixed rule: the AI proposes, I decide, and nothing goes into a document or a product without a source I can show.</p>
+    </div>
+</section>
+
+<section class="wrap pf-secao">
+    <header class="pf-cabeca">
+        <h2>Experience</h2>
+    </header>
+    {{> "portfolio/experiencia-en"}}
+</section>
+
+<section class="wrap pf-secao">
+    <header class="pf-cabeca">
+        <h2>Skills</h2>
+        <p>Each area with a case where it shows up.</p>
+    </header>
+    {{> "portfolio/competencias-en"}}
+</section>
+
+<section class="wrap pf-secao">
+    <header class="pf-cabeca">
+        <h2>Personal projects</h2>
+        <p>Products I build and use, and games where I try out ideas.</p>
+    </header>
+    <div class="cases-lista">
+        {{#get "posts" filter="tag:en-products" order="published_at desc" limit="20" include="tags" as |produtos|}}
+            {{#foreach produtos}}{{> "portfolio/case"}}{{/foreach}}
+        {{/get}}
+        {{#get "posts" filter="tag:en-games" order="published_at desc" limit="20" include="tags" as |jogos|}}
+            {{#foreach jogos}}{{> "portfolio/case"}}{{/foreach}}
+        {{/get}}
+    </div>
+</section>
+
+{{> contato}}

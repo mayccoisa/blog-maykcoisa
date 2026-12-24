@@ -1,6 +1,6 @@
 {{!-- Capa do projeto. Com "capa", usa a imagem real em duotom; sem ela, desenha a
       arte da marca: fundo e motivo pelo tipo, sigla grande do projeto. --}}
-<div class="proj-capa proj-capa-{{tipo}}{{#if capa}} duo{{/if}}" role="img" aria-label="Capa do projeto {{nome}}">
+<div class="proj-capa proj-capa-{{tipo}}{{#if capa}} duo{{/if}}" role="img" aria-label="{{#match @root.relativeUrl "~^" "/en/"}}Cover of the project {{nome}}{{else}}Capa do projeto {{nome}}{{/match}}">
     {{#if capa}}
         <img src="{{capa}}" alt="" loading="lazy" />
     {{else}}

@@ -4,9 +4,7 @@
     <div class="post-wrap">
 
         <header class="post-head">
-            {{#if primary_tag}}
-                <a class="tag" href="{{primary_tag.url}}">{{> "icone-assunto" slug=primary_tag.slug}}{{primary_tag.name}}</a>
-            {{/if}}
+            {{> categoria}}
 
             <h1>{{title}}</h1>
 
@@ -17,9 +15,9 @@
             <div class="post-meta">
                 <span>{{primary_author.name}}</span>
                 <span aria-hidden="true">·</span>
-                <time datetime="{{date format='YYYY-MM-DD'}}">{{date format="D MMM YYYY" locale="pt-BR"}}</time>
+                <time datetime="{{date format='YYYY-MM-DD'}}">{{#match @root.relativeUrl "~^" "/en/"}}{{date format="D MMM YYYY" locale="en"}}{{else}}{{date format="D MMM YYYY" locale="pt-BR"}}{{/match}}</time>
                 <span aria-hidden="true">·</span>
-                <span>{{reading_time minute="1 min de leitura" minutes="% min de leitura"}}</span>
+                <span>{{#match @root.relativeUrl "~^" "/en/"}}{{reading_time minute="1 min read" minutes="% min read"}}{{else}}{{reading_time minute="1 min de leitura" minutes="% min de leitura"}}{{/match}}</span>
             </div>
         </header>
 
@@ -43,8 +41,8 @@
 
         {{#if tags}}
             <div class="post-tags">
-                <span>Assuntos</span>
-                {{#foreach tags}}<a href="{{url}}">{{name}}</a>{{/foreach}}
+                <span>{{#match @root.relativeUrl "~^" "/en/"}}Topics{{else}}Assuntos{{/match}}</span>
+                {{#foreach tags}}<a href="{{> url-assunto}}">{{name}}</a>{{/foreach}}
             </div>
         {{/if}}
 
@@ -56,16 +54,15 @@
             {{/if}}
             <div class="post-author-text">
                 <b>{{primary_author.name}}</b>
-                {{#if primary_author.bio}}<p>{{primary_author.bio}}</p>{{/if}}
+                {{#if primary_author.bio}}<p>{{#match @root.relativeUrl "~^" "/en/"}}Product, technology and games. Ideas in the making.{{else}}{{primary_author.bio}}{{/match}}</p>{{/if}}
             </div>
         </div>
 
         {{#if primary_tag}}
-            {{#get "posts" filter="tags:{{primary_tag.slug}}+id:-{{id}}" limit="3" as |relacionados|}}
+            {{#get "posts" filter="tags:{{primary_tag.slug}}+id:-{{id}}" limit="3" include="tags" as |relacionados|}}
                 {{#if relacionados}}
                     <section class="related">
-                        <span class="eyebrow">Continue lendo</span>
-                        <h2>Outras descobertas</h2>
+                        <h2>{{#match @root.relativeUrl "~^" "/en/"}}Keep reading{{else}}Continue por aqui{{/match}}</h2>
                         <div class="grid grid-related">
                             {{#foreach relacionados}}{{> card}}{{/foreach}}
                         </div>

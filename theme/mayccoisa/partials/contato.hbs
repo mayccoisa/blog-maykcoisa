@@ -1,0 +1,15 @@
+<section class="wrap contato" id="contato">
+    <div class="contato-chamada">
+        <h2>{{#match @root.relativeUrl "~^" "/en/"}}Let's <em>talk.</em>{{else}}Vamos <em>conversar.</em>{{/match}}</h2>
+        <p>{{#match @root.relativeUrl "~^" "/en/"}}Open to conversations about product, applied AI and new challenges.{{else}}Aberto a conversas sobre produto, IA aplicada e novos desafios.{{/match}}</p>
+        <a class="botao botao-cheio" href="mailto:mayconvsrocha@gmail.com">{{#match @root.relativeUrl "~^" "/en/"}}Send an e-mail{{else}}Escrever um e-mail{{/match}}</a>
+        <span class="contato-local">{{#match @root.relativeUrl "~^" "/en/"}}Curitiba, Brazil{{else}}Curitiba, Brasil{{/match}}</span>
+    </div>
+
+    <ul class="contato-canais">
+        <li><a href="https://www.linkedin.com/in/mayconrochaux" target="_blank" rel="noopener"><b>LinkedIn</b><span>linkedin.com/in/mayconrochaux</span></a></li>
+        <li><a href="https://github.com/mayccoisa" target="_blank" rel="noopener"><b>GitHub</b><span>github.com/mayccoisa</span></a></li>
+        <li><a href="mailto:mayconvsrocha@gmail.com"><b>E-mail</b><span>mayconvsrocha@gmail.com</span></a></li>
+        <li><a href="https://drive.google.com/file/d/1Qv8SVY0yPY_PABXSC_Ir0BVBxsa2U7Cb/view?usp=sharing" target="_blank" rel="noopener">{{#match @root.relativeUrl "~^" "/en/"}}<b>Résumé</b><span>PDF on Google Drive</span>{{else}}<b>Currículo</b><span>PDF no Google Drive</span>{{/match}}</a></li>
+    </ul>
+</section>

@@ -1,0 +1,11 @@
+{{!-- Saída de partials/idioma. --}}
+{{~#match modo "link"~}}
+    {{~#unless reserva~}}
+        <link rel="alternate" hreflang="{{#match @root.relativeUrl "~^" "/en/"}}en{{else}}pt-BR{{/match}}" href="{{@site.url}}{{@root.relativeUrl}}" />
+        <link rel="alternate" hreflang="{{#match @root.relativeUrl "~^" "/en/"}}pt-BR{{else}}en{{/match}}" href="{{#if endereco}}{{endereco}}{{else}}{{@site.url}}{{caminho}}{{/if}}" />
+    {{~/unless~}}
+{{~else~}}
+    {{~#if reserva~}}{{@site.url}}{{#match @root.relativeUrl "~^" "/en/"}}/{{else}}/en/{{/match}}
+    {{~else if endereco~}}{{endereco}}
+    {{~else~}}{{@site.url}}{{caminho}}{{~/if~}}
+{{~/match~}}

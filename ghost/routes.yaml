@@ -1,0 +1,52 @@
+# Rotas do site nos dois idiomas. O Ghost lê este arquivo em content/settings/routes.yaml
+# e só percebe mudanças quando reinicia.
+#
+# O inglês é tudo o que tem o assunto interno #en. As páginas fixas e os assuntos em
+# inglês existem no Ghost com slug "en-..." e aparecem aqui no endereço definitivo.
+routes:
+  /en/portfolio/:
+    template: page-en-portfolio
+    data: page.en-portfolio
+  /en/projects/:
+    template: page-en-projects
+    data: page.en-projects
+  /en/references/:
+    template: page-en-references
+    data: page.en-references
+  /en/about/:
+    template: page
+    data: page.en-about
+  /en/weon/:
+    controller: channel
+    filter: tag:en-weon
+    template: tag
+    data: tag.en-weon
+  /en/products/:
+    controller: channel
+    filter: tag:en-products
+    template: tag
+    data: tag.en-products
+  /en/games/:
+    controller: channel
+    filter: tag:en-games
+    template: tag
+    data: tag.en-games
+  /en/technology/:
+    controller: channel
+    filter: tag:en-technology
+    template: tag
+    data: tag.en-technology
+
+collections:
+  /en/:
+    permalink: /en/{slug}/
+    template: index-en
+    filter: tag:hash-en
+  /:
+    permalink: /{slug}/
+    template: index
+    filter: tag:-hash-en
+
+taxonomies:
+  tag: /tag/{slug}/
+  author: /author/{slug}/

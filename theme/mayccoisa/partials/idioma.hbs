@@ -1,0 +1,41 @@
+{{!-- Endereço desta página no outro idioma. O par de cada post vem do assunto interno #par-...;
+      as páginas fixas e os assuntos estão listados aqui, na mesma ordem de ghost/routes.yaml.
+      modo="link": a etiqueta hreflang do <head>, só quando existe tradução.
+      sem modo: o endereço para o seletor do topo, que cai na página inicial se não houver par. --}}
+{{~#is "post"~}}
+    {{~#post~}}
+        {{~#has tag="#traduzido"~}}
+            {{~#foreach tags visibility="internal"~}}{{~#match slug "~^" "hash-par-"~}}
+                {{~#get "posts" filter="tag:{{slug}}" limit="2" include="tags" as |par|~}}
+                    {{~#foreach par~}}
+                        {{~#match @root.relativeUrl "~^" "/en/"~}}
+                            {{~#has tag="#en"~}}{{~else~}}{{~> idioma-saida endereco=url modo=../../../../modo~}}{{~/has~}}
+                        {{~else~}}
+                            {{~#has tag="#en"~}}{{~> idioma-saida endereco=url modo=../../../../modo~}}{{~/has~}}
+                        {{~/match~}}
+                    {{~/foreach~}}
+                {{~/get~}}
+            {{~/match~}}{{~/foreach~}}
+        {{~else~}}{{~> idioma-saida modo=../modo reserva="sim"~}}{{~/has~}}
+    {{~/post~}}
+{{~else~}}
+    {{~#match @root.relativeUrl "/"~}}{{~> idioma-saida caminho="/en/"~}}
+    {{~else match @root.relativeUrl "/en/"~}}{{~> idioma-saida caminho="/"~}}
+    {{~else match @root.relativeUrl "/portfolio/"~}}{{~> idioma-saida caminho="/en/portfolio/"~}}
+    {{~else match @root.relativeUrl "/en/portfolio/"~}}{{~> idioma-saida caminho="/portfolio/"~}}
+    {{~else match @root.relativeUrl "/projetos/"~}}{{~> idioma-saida caminho="/en/projects/"~}}
+    {{~else match @root.relativeUrl "/en/projects/"~}}{{~> idioma-saida caminho="/projetos/"~}}
+    {{~else match @root.relativeUrl "/referencias/"~}}{{~> idioma-saida caminho="/en/references/"~}}
+    {{~else match @root.relativeUrl "/en/references/"~}}{{~> idioma-saida caminho="/referencias/"~}}
+    {{~else match @root.relativeUrl "/sobre/"~}}{{~> idioma-saida caminho="/en/about/"~}}
+    {{~else match @root.relativeUrl "/en/about/"~}}{{~> idioma-saida caminho="/sobre/"~}}
+    {{~else match @root.relativeUrl "/tag/weon/"~}}{{~> idioma-saida caminho="/en/weon/"~}}
+    {{~else match @root.relativeUrl "/en/weon/"~}}{{~> idioma-saida caminho="/tag/weon/"~}}
+    {{~else match @root.relativeUrl "/tag/produtos/"~}}{{~> idioma-saida caminho="/en/products/"~}}
+    {{~else match @root.relativeUrl "/en/products/"~}}{{~> idioma-saida caminho="/tag/produtos/"~}}
+    {{~else match @root.relativeUrl "/tag/jogos/"~}}{{~> idioma-saida caminho="/en/games/"~}}
+    {{~else match @root.relativeUrl "/en/games/"~}}{{~> idioma-saida caminho="/tag/jogos/"~}}
+    {{~else match @root.relativeUrl "/tag/tecnologia/"~}}{{~> idioma-saida caminho="/en/technology/"~}}
+    {{~else match @root.relativeUrl "/en/technology/"~}}{{~> idioma-saida caminho="/tag/tecnologia/"~}}
+    {{~else~}}{{~> idioma-saida reserva="sim"~}}{{~/match~}}
+{{~/is~}}

@@ -1,0 +1,27 @@
+{{!-- Post marcado como destaque no Ghost, aberto em card grande. --}}
+<article class="destaque" data-tipos="{{> tipos}}" aria-label="{{#match @root.relativeUrl "~^" "/en/"}}Featured{{else}}Em destaque{{/match}}">
+    <div class="destaque-arte" aria-hidden="true">
+        <span class="destaque-selo">{{#match @root.relativeUrl "~^" "/en/"}}Featured{{else}}Destaque{{/match}}</span>
+        <div class="destaque-marca">{{> simbolo}}<span class="marca-nome">{{@site.title}}</span></div>
+        <div class="polaroides">
+            {{#get "posts" filter="slug:[uaw,pm-hub,palworld-card-game]" limit="3" as |fotos|}}
+                {{#foreach fotos}}
+                    <span class="polaroide"><img src="{{img_url feature_image size="s"}}" alt="" loading="lazy" width="320" height="213" /><b>{{#match slug "uaw"}}UAW{{/match}}{{#match slug "pm-hub"}}Product Hub{{/match}}{{#match slug "palworld-card-game"}}Palworld{{/match}}</b></span>
+                {{/foreach}}
+            {{/get}}
+        </div>
+    </div>
+
+    <div class="destaque-texto">
+        <div class="destaque-linha">{{> categoria}}<time datetime="{{date format="YYYY-MM-DD"}}">{{#match @root.relativeUrl "~^" "/en/"}}{{date format="D MMM YYYY" locale="en"}}{{else}}{{date format="D MMM YYYY" locale="pt-BR"}}{{/match}}</time></div>
+        <h2><a href="{{url}}">{{title}}</a></h2>
+        <p>{{excerpt characters="150"}}</p>
+        <ol class="destaque-pontos">{{> rotulos}}</ol>
+        <div class="destaque-acoes">
+            <a class="botao botao-cheio" href="{{url}}">{{#match @root.relativeUrl "~^" "/en/"}}{{#has tag="WeON, Products, Games"}}See the case{{else}}Read the article{{/has}}{{else}}Ver {{#has tag="WeON, Produtos, Jogos"}}o case{{else}}o artigo{{/has}}{{/match}}
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            {{#if primary_tag}}<a class="destaque-todos" href="{{#primary_tag}}{{> url-assunto}}{{/primary_tag}}">{{#match @root.relativeUrl "~^" "/en/"}}All {{primary_tag.name}}{{else}}Tudo de {{primary_tag.name}}{{/match}}</a>{{/if}}
+        </div>
+    </div>
+</article>

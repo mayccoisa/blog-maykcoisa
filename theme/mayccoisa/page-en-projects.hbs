@@ -1,0 +1,42 @@
+{{!< default}}
+{{!-- Página /en/projects/, versão em inglês de page-projetos.hbs. A lista vem de partials/projetos/dados-en.hbs. --}}
+<section class="wrap intro proj-intro">
+    <div class="intro-top">
+        <span class="intro-sign">{{> "projetos/total"}} projects · with a new version in the last 30 days</span>
+    </div>
+    <h1>Projects that made it off the page. Some open, others still <em>in the workshop.</em></h1>
+    <p class="proj-lead">Games, extensions and tools I build between one article and the next. Public projects go straight to GitHub. Private projects show a badge and no link.</p>
+    <span class="proj-total-mobile">{{> "projetos/total"}} projects · last 30 days</span>
+</section>
+
+<div class="wrap" data-projetos>
+    <div class="proj-filters" role="group" aria-label="Filter projects by type" hidden>
+        <button type="button" class="proj-filter" data-filtro="todos" aria-pressed="true">All</button>
+        <button type="button" class="proj-filter" data-filtro="jogos" aria-pressed="false">Games</button>
+        <button type="button" class="proj-filter" data-filtro="playnite" aria-pressed="false">Playnite extensions</button>
+        <button type="button" class="proj-filter" data-filtro="ferramentas" aria-pressed="false">Tools and AI</button>
+        <button type="button" class="proj-filter" data-filtro="pm" aria-pressed="false">PM products</button>
+    </div>
+
+    {{> "projetos/dados-en" modo="destaque"}}
+
+    <div class="section-head proj-head">
+        <div>
+            <h2>All projects</h2>
+        </div>
+        <span class="section-count">Newest to oldest, by type</span>
+    </div>
+
+    <div class="proj-grid">
+        {{> "projetos/dados-en" modo="grade"}}
+    </div>
+
+    <p class="proj-empty" hidden>No projects of this type for now.</p>
+
+    <button type="button" class="proj-more" hidden></button>
+</div>
+
+<section class="wrap closing">
+    <h2>Every project makes a story for the blog.</h2>
+    <a href="{{@site.url}}/en/#artigos">Read the articles <span aria-hidden="true">↗</span></a>
+</section>

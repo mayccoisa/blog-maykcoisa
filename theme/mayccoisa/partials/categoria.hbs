@@ -1,0 +1,4 @@
+{{!-- Linha de categoria de um post: ponto colorido, tipo e detalhe.
+      O tipo vem do assunto (WeON, Produtos, Jogos, ou o nome em inglês); sem um deles, é artigo.
+      A área e o estado vêm dos assuntos internos #area-... e #estado-.... --}}
+{{#has tag="WeON"}}<span class="categoria" data-cat="weon">WeON{{else has tag="Products"}}<span class="categoria" data-cat="produtos">Product{{else has tag="Games"}}<span class="categoria" data-cat="jogos">Game{{else has tag="Produtos"}}<span class="categoria" data-cat="produtos">Produto{{else has tag="Jogos"}}<span class="categoria" data-cat="jogos">Jogo{{else}}<span class="categoria" data-cat="artigos">{{#match @root.relativeUrl "~^" "/en/"}}Article{{else}}Artigo{{/match}}{{#if primary_tag}} · {{primary_tag.name}}{{/if}}{{/has}}{{#foreach tags visibility="internal"}}{{#match slug "~^" "hash-area-"}} · {{description}}{{/match}}{{#match slug "~^" "hash-estado-"}} · {{description}}{{/match}}{{/foreach}}</span>

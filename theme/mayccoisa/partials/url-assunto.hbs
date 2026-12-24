@@ -1,0 +1,6 @@
+{{!-- Endereço de um assunto. Os assuntos em inglês têm endereço próprio em ghost/routes.yaml. --}}
+{{~#match slug "en-weon"~}}{{@site.url}}/en/weon/
+{{~else match slug "en-products"~}}{{@site.url}}/en/products/
+{{~else match slug "en-games"~}}{{@site.url}}/en/games/
+{{~else match slug "en-technology"~}}{{@site.url}}/en/technology/
+{{~else~}}{{url}}{{~/match~}}

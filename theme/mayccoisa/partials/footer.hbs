@@ -1,23 +1,28 @@
-<footer class="site-foot">
-    <div class="wrap foot-bar">
-        <a class="brand brand-foot" href="{{@site.url}}" aria-label="{{@site.title}} — página inicial">
-            {{#if @site.logo}}
-                <img class="brand-logo" src="{{@site.logo}}" alt="{{@site.title}}" />
-            {{else}}
-                <img class="brand-mark" src="{{asset "images/marca.png"}}" alt="" width="30" height="30" />
-                <span class="brand-word">{{@site.title}}</span>
-            {{/if}}
+<footer class="rodape">
+    <div class="wrap rodape-barra">
+        <a class="marca" href="{{#match @root.relativeUrl "~^" "/en/"}}{{@site.url}}/en/{{else}}{{@site.url}}{{/match}}" aria-label="{{@site.title}}, {{#match @root.relativeUrl "~^" "/en/"}}home page{{else}}página inicial{{/match}}">
+            {{> simbolo}}
+            <span class="marca-nome">{{@site.title}}</span>
         </a>
 
-        <p class="foot-tagline">{{#if @site.description}}{{@site.description}}{{else}}Tecnologia, lifestyle e tudo mais.{{/if}}</p>
+        <nav class="rodape-menu" aria-label="{{#match @root.relativeUrl "~^" "/en/"}}Footer navigation{{else}}Navegação do rodapé{{/match}}">
+            {{#match @root.relativeUrl "~^" "/en/"}}
+            <a href="{{@site.url}}/en/portfolio/">Portfolio</a>
+            <a href="{{@site.url}}/en/projects/">Projects</a>
+            <a href="{{@site.url}}/en/references/">References</a>
+            <a href="{{@site.url}}/en/about/">About</a>
+            <a href="{{@site.url}}/en/#contato">Contact</a>
+            <a href="{{@site.url}}/en/rss/">RSS</a>
+            {{else}}
+            <a href="{{@site.url}}/portfolio/">Portfólio</a>
+            <a href="{{@site.url}}/projetos/">Projetos</a>
+            <a href="{{@site.url}}/referencias/">Referências</a>
+            <a href="{{@site.url}}/sobre/">Sobre</a>
+            <a href="{{@site.url}}/#contato">Contato</a>
+            <a href="{{@site.url}}/rss/">RSS</a>
+            {{/match}}
+        </nav>
 
-        <div class="foot-meta">
-            <span>© {{date format="YYYY"}} {{@site.title}}</span>
-            <a class="foot-rss" href="{{@site.url}}/projetos/">Projetos</a>
-            <a class="foot-rss" href="{{@site.url}}/referencias/">Referências</a>
-            <a class="foot-rss" href="{{@site.url}}/sobre/">Sobre</a>
-            <a class="foot-rss" href="https://github.com/mayccoisa" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-            <a class="foot-rss" href="{{@site.url}}/rss/">RSS</a>
-        </div>
+        <span class="rodape-direitos">© {{date format="YYYY"}} Maycon Rocha</span>
     </div>
 </footer>
