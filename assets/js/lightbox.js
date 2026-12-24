@@ -14,24 +14,29 @@
     let atual = 0;
     let ultimoFoco = null;
 
+    const ingles = document.documentElement.lang === 'en';
+    const T = ingles
+        ? { imagens: 'Article images', fechar: 'Close image', anterior: 'Previous image', proxima: 'Next image', de: 'of', ampliar: 'Enlarge image', sem: 'no description' }
+        : { imagens: 'Imagens do artigo', fechar: 'Fechar imagem', anterior: 'Imagem anterior', proxima: 'Próxima imagem', de: 'de', ampliar: 'Ampliar imagem', sem: 'sem descrição' };
+
     const janela = document.createElement('dialog');
     janela.className = 'lightbox';
-    janela.setAttribute('aria-label', 'Imagens do artigo');
+    janela.setAttribute('aria-label', T.imagens);
     janela.innerHTML = `
         <div class="lightbox-topo">
             <span class="lightbox-contador" aria-live="polite"></span>
-            <button type="button" class="lightbox-fechar" aria-label="Fechar imagem">
+            <button type="button" class="lightbox-fechar" aria-label="${T.fechar}">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
             </button>
         </div>
-        <button type="button" class="lightbox-seta lightbox-anterior" aria-label="Imagem anterior">
+        <button type="button" class="lightbox-seta lightbox-anterior" aria-label="${T.anterior}">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
         </button>
         <figure class="lightbox-palco">
             <img alt="" />
             <figcaption></figcaption>
         </figure>
-        <button type="button" class="lightbox-seta lightbox-proxima" aria-label="Próxima imagem">
+        <button type="button" class="lightbox-seta lightbox-proxima" aria-label="${T.proxima}">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
         </button>`;
     document.body.appendChild(janela);
@@ -60,7 +65,7 @@
         const texto = img.closest('figure')?.querySelector('figcaption')?.textContent.trim() || img.alt || '';
         legenda.textContent = texto;
         legenda.hidden = !texto;
-        contador.textContent = varias ? `${atual + 1} de ${imagens.length}` : '';
+        contador.textContent = varias ? `${atual + 1} ${T.de} ${imagens.length}` : '';
         anterior.hidden = proxima.hidden = !varias;
         if (varias) {
             pre(atual + 1);
@@ -83,7 +88,7 @@
         img.classList.add('zoomavel');
         img.tabIndex = 0;
         img.setAttribute('role', 'button');
-        img.setAttribute('aria-label', `Ampliar imagem: ${img.alt || 'sem descrição'}`);
+        img.setAttribute('aria-label', `${T.ampliar}: ${img.alt || T.sem}`);
         img.addEventListener('click', () => abrir(indice));
         img.addEventListener('keydown', (evento) => {
             if (evento.key === 'Enter' || evento.key === ' ') {

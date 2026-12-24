@@ -1,14 +1,14 @@
 > ## Content Index
-> Fetch the complete content index at: http://localhost:2368/llms.txt
+> Fetch the complete content index at: https://blog.maykcoisa.com.br/llms.txt
 > Use this file to discover other available public pages before exploring further.
 
 # Como o Content Studio organiza a produção de artigos do Maykcoisa
-- URL: http://localhost:2368/content-studio/
+- URL: https://blog.maykcoisa.com.br/content-studio/
 - Published: 2026-11-16T09:00:00.000Z
 - Updated: 2026-11-19T00:46:48.000Z
 - Description: O estúdio editorial que montei para transformar uma ideia em artigo, post, carrossel e roteiro, com revisão e histórico de versões.
 - Author: Maycon Rocha
-- Tags: Tecnologia
+- Tags: Tecnologia, #par-content-studio, #traduzido
 
 Sempre tive vontade de ter um blog. Agora que estou tirando essa ideia do papel, quero encontrar uma forma de mantê-lo que caiba junto da minha rotina de trabalho CLT, com tempo para preparar os assuntos e voltar aos textos quando puder dar atenção a eles.
 

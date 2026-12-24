@@ -4,13 +4,25 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Quando construir fica fácil, o que você tira do papel?</title>
+    <meta name="theme-color" content="#0e0e12" />
+    <script>
+        try {
+            if (localStorage.getItem('tema') === 'claro') {
+                document.documentElement.setAttribute('data-theme', 'claro');
+                document.querySelector('meta[name="theme-color"]').content = '#fffdf6';
+            }
+        } catch (e) { /* sem armazenamento, fica o escuro */ }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" />
-    <link rel="stylesheet" href="/assets/css/main.css?v=YsBCsTk04_TGspL8" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=Jersey+15&display=swap" />
+    <link rel="stylesheet" href="/assets/css/main.css?v=zAOOwAQf16Fi0Osx" />
+    <link rel="stylesheet" href="/assets/css/inicio.css?v=iGO4z1eGTISuoeiw" />
 
-    <meta name="description" content="Como construí, sem saber desenvolver jogos, um jogo de cartas de fã do Palworld organizando o trabalho dos agentes de IA.">
+    
+    <link rel="alternate" hreflang="pt-BR" href="https://blog.maykcoisa.com.br/palworld-card-game/" />
+        <link rel="alternate" hreflang="en" href="https://blog.maykcoisa.com.br/en/when-building-gets-easy/" />    <meta name="description" content="Como construí, sem saber desenvolver jogos, um jogo de cartas de fã do Palworld organizando o trabalho dos agentes de IA.">
     <link rel="icon" href="/content/images/size/w256h256/maykcoisa/icone.png" type="image/png">
     <link rel="canonical" href="https://blog.maykcoisa.com.br/palworld-card-game/">
     <link rel="alternate" type="text/markdown" href="https://blog.maykcoisa.com.br/palworld-card-game.md">
@@ -24,6 +36,7 @@
     <meta property="og:image" content="https://blog.maykcoisa.com.br/content/images/projetos/palworld-card-game/mesa-principal.jpg">
     <meta property="article:published_time" content="2026-11-16T10:00:00.000Z">
     <meta property="article:modified_time" content="2026-11-19T00:46:48.000Z">
+    <meta property="article:tag" content="Jogos">
     <meta property="article:tag" content="Tecnologia">
     
     <meta name="twitter:card" content="summary_large_image">
@@ -34,7 +47,7 @@
     <meta name="twitter:label1" content="Written by">
     <meta name="twitter:data1" content="Maycon Rocha">
     <meta name="twitter:label2" content="Filed under">
-    <meta name="twitter:data2" content="Tecnologia">
+    <meta name="twitter:data2" content="Jogos, Tecnologia">
     <meta property="og:image:width" content="960">
     <meta property="og:image:height" content="540">
     
@@ -75,7 +88,7 @@
         "width": 960,
         "height": 540
     },
-    "keywords": "Tecnologia",
+    "keywords": "Jogos, Tecnologia",
     "description": "Como construí, sem saber desenvolver jogos, um jogo de cartas de fã do Palworld organizando o trabalho dos agentes de IA.",
     "mainEntityOfPage": "https://blog.maykcoisa.com.br/palworld-card-game/"
 }
@@ -98,38 +111,43 @@
     gtag('config', 'G-LCXX21KYE6');
 </script>
 </head>
-<body class="post-template tag-tecnologia">
+<body class="post-template tag-jogos tag-tecnologia tag-hash-area-card-game tag-hash-estado-em-testes tag-hash-rotulo-regras-oficiais-do-card-game tag-hash-rotulo-28-duelistas-no-duelo-livre tag-hash-rotulo-windows-android-e-controle tag-hash-par-palworld-card-game tag-hash-traduzido">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-    <header class="site-head">
-    <div class="wrap nav-bar">
-        <a class="brand" href="https://blog.maykcoisa.com.br" aria-label="Maykcoisa — página inicial">
-                <img class="brand-mark" src="/assets/images/marca.png?v=alCYOouK3Oz5Vdlj" alt="" width="36" height="36" />
-                <span class="brand-word">Maykcoisa</span>
+    <header class="topo">
+    <div class="wrap topo-barra">
+        <a class="brand marca" href="https://blog.maykcoisa.com.br" aria-label="Maykcoisa, página inicial">
+            <svg class="marca-simbolo" aria-hidden="true" focusable="false" viewBox="240 348 775 635" xmlns="http://www.w3.org/2000/svg"><path fill="#7518FF" d="M240 468C240 400 295 348 371 348C410 348 440 360 466 385L592 512Q626 541 661 512L748 434C762 422 790 422 806 434C826 448 836 468 836 492C836 590 690 740 562 740C535 740 512 731 497 719C470 700 440 674 418 652L466 768C477 796 483 822 483 852C483 925 430 983 359 983C293 983 240 930 240 866ZM935 539C985 592 1015 645 1015 700V866C1015 932 955 983 887 983C850 983 815 967 787 942L655 818C640 804 643 785 660 776C770 718 895 650 935 539Z"/><path fill="#FF684F" d="M793 399C815 367 852 348 893 348C962 348 1015 402 1015 468V583C960 490 890 430 793 399Z"/></svg>
+            <span class="marca-nome">Maykcoisa</span>
         </a>
 
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
-            <span class="menu-bars" aria-hidden="true"></span>
-            <span class="menu-text">Menu</span>
-        </button>
-
-        <div class="nav-area" id="menu-principal">
-            <nav class="nav-links" aria-label="Navegação principal">
-                <ul class="nav">
-    <li class="nav-blog"><a href="https://blog.maykcoisa.com.br/">Blog</a></li>
+        <nav class="topo-menu" id="menu-principal" aria-label="Navegação principal">
+            <ul class="nav">
+    <li class="nav-inicio"><a href="https://blog.maykcoisa.com.br/">Início</a></li>
+    <li class="nav-portfolio"><a href="https://blog.maykcoisa.com.br/portfolio/">Portfólio</a></li>
     <li class="nav-projetos"><a href="https://blog.maykcoisa.com.br/projetos/">Projetos</a></li>
     <li class="nav-referencias"><a href="https://blog.maykcoisa.com.br/referencias/">Referências</a></li>
-    <li class="nav-assuntos"><a href="https://blog.maykcoisa.com.br/#assuntos">Assuntos</a></li>
     <li class="nav-sobre"><a href="https://blog.maykcoisa.com.br/sobre/">Sobre</a></li>
 </ul>
 
-            </nav>
+        </nav>
 
-            <button class="nav-search" type="button" data-busca aria-label="Buscar artigos e projetos">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path d="M14.95 14.95a1 1 0 0 1 1.41 0l6.34 6.34a1 1 0 0 1-1.41 1.41l-6.34-6.34a1 1 0 0 1 0-1.41Z" fill="currentColor"/>
-                    <path d="M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm-9 7a9 9 0 1 1 18 0 9 9 0 0 1-18 0Z" fill="currentColor"/>
-                </svg>
+        <div class="topo-acoes">
+            <a class="botao botao-contorno topo-contato" href="https://blog.maykcoisa.com.br/#contato">Falar comigo</a>
+            <a class="topo-icone topo-idioma" href="https://blog.maykcoisa.com.br/en/when-building-gets-easy/" hreflang="en" lang="en" aria-label="View in English">EN</a>
+            <button class="topo-icone" type="button" data-busca aria-label="Buscar artigos e projetos">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            </button>
+            <button class="topo-icone" type="button" data-tema aria-label="Usar tema claro">
+                <svg class="icone-sol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                <svg class="icone-lua" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg>
+            </button>
+            <a class="topo-icone topo-rede" href="https://github.com/mayccoisa" target="_blank" rel="noopener" aria-label="GitHub, abre em nova aba"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a10.9 10.9 0 0 1 5.75 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+</a>
+            <a class="topo-icone topo-rede" href="https://www.linkedin.com/in/mayconrochaux" target="_blank" rel="noopener" aria-label="LinkedIn, abre em nova aba"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 9h4v12H3zM5 3a2.2 2.2 0 1 1 0 4.4A2.2 2.2 0 0 1 5 3zM9.5 9h3.8v1.7c.6-1.1 2-2 3.9-2 3.6 0 4.3 2.3 4.3 5.4V21h-4v-6.1c0-1.5 0-3.2-2-3.2s-2.1 1.5-2.1 3.1V21h-4z"/></svg>
+</a>
+            <button class="topo-icone menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Menu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
             </button>
         </div>
     </div>
@@ -140,8 +158,7 @@
     <div class="post-wrap">
 
         <header class="post-head">
-                <a class="tag" href="https://blog.maykcoisa.com.br/tag/tecnologia/"><svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>
-Tecnologia</a>
+            <span class="categoria" data-cat="jogos">Jogo · Card game · Em testes</span>
 
             <h1>Quando construir fica fácil, o que você tira do papel?</h1>
 
@@ -152,7 +169,7 @@ Tecnologia</a>
                 <span aria-hidden="true">·</span>
                 <time datetime="2026-11-16">16 nov 2026</time>
                 <span aria-hidden="true">·</span>
-                <span>3 min de leitura</span>
+                <span>4 min de leitura</span>
             </div>
         </header>
 
@@ -170,11 +187,24 @@ Tecnologia</a>
 
         <div class="post-content">
             <p>Palworld foi o jogo que mais joguei neste ano. Eu ligava o PC com vontade de voltar àquele mundo, explorar os biomas e descobrir monstros, itens e dungeons. Queria continuar aquela experiência, e essa vontade também me levou ao jogo de cartas.</p><p>As cartas físicas não estavam ao meu alcance aqui no Brasil. Resolvi, então, construir uma versão em que pudesse jogar contra o computador e aprender as regras durante as partidas. Eu ainda não sabia desenvolver jogos, mas já vinha aprendendo a organizar o trabalho de agentes de IA e quis usar essa experiência para tentar.</p><p>O Palworld Card Game é uma das ideias pessoais que consegui tirar do papel dessa forma. A maior parte dos meus projetos está ligada a produto e à maneira como trabalho; este começou pela vontade de jogar. Para construí-lo, precisei explicar o que queria, definir o recorte e acompanhar o que os agentes entregavam.</p><p>É um projeto independente de fã, sem ligação com a Pocketpair ou a Bushiroad.</p><h2 id="um-jogo-para-aprender-jogando">Um jogo para aprender jogando</h2><p>A proposta é montar um baralho e disputar uma partida contra o computador, com o próprio jogo aplicando as regras. O tutorial e o modo de treino ajudam a começar. Depois, dá para experimentar no duelo livre e voltar ao construtor de baralhos para ajustar as escolhas.</p><p>Construí o projeto em Godot. Ele tem português e inglês, versões para PC e Android e suporte a controle. O recorte inicial era menor: rodar em Windows, ter partidas contra um bot e usar as cartas disponíveis, com regras automáticas e português, sem uma economia para administrar.</p><p>Esse recorte ficou registrado no GDD, o documento que descreve o jogo. Era uma referência para consultar quando surgissem novas ideias ou problemas, em vez de decidir tudo de novo a cada pedido.</p><figure class="kg-card kg-image-card"><img src="https://blog.maykcoisa.com.br/content/images/projetos/palworld-card-game/game-hub-escopo.jpg" class="kg-image" alt="Documento de escopo do Palworld aberto no Game Hub, com a visão do jogo e o objetivo da experiência." loading="lazy"></figure><p>O escopo descreve o jogo que quero construir antes de detalhar a implementação.</p><h2 id="como-passei-a-ideia-para-os-agentes">Como passei a ideia para os agentes</h2><p>Parti de algo que já sabia fazer: montar um harness. Esse nome reúne a estrutura em volta dos agentes de IA, como as instruções, as tarefas que recebem, os limites do que podem alterar e a maneira de conferir a entrega.</p><p>No projeto, essa organização começa na pasta do jogo, com o escopo escrito e um plano de implementação. O plano divide o trabalho em etapas e define critérios para verificar cada entrega. As tarefas guardam os pedidos, o relato da implementação e as verificações realizadas.</p><figure class="kg-card kg-image-card"><img src="https://blog.maykcoisa.com.br/content/images/projetos/palworld-card-game/game-hub-tarefas.jpg" class="kg-image" alt="Projeto Palworld aberto no Game Hub, com tarefas organizadas por etapa e progresso." loading="lazy"></figure><p>O quadro do Palworld no Game Hub reúne o andamento da execução e as tarefas que aguardam meu teste.</p><p>Assim consigo acompanhar o que o agente alterou e o que ainda precisa de revisão. Meu papel inclui observar o jogo funcionando e apontar o que precisa mudar, inclusive quando um problema só aparece durante uma partida.</p><h2 id="uma-compra-de-carta-que-parecia-acontecer-v%C3%A1rias-vezes">Uma compra de carta que parecia acontecer várias vezes</h2><p>Durante uma partida, percebi que a animação de compra parecia puxar cartas várias vezes. Registrei o problema na tarefa PAL-0016. O diagnóstico encontrou uma causa específica: os eventos de compra estavam animando as últimas cartas do estado final da mão.</p><figure class="kg-card kg-image-card"><img src="https://blog.maykcoisa.com.br/content/images/projetos/palworld-card-game/game-hub-tarefa-plano.jpg" class="kg-image" alt="Tarefa PAL-0016 aberta no Game Hub, com o diagnóstico da animação e os quatro passos do plano marcados." loading="lazy"></figure><p>A observação feita durante a partida virou uma tarefa com diagnóstico e passos de execução registrados.</p><p>A correção organizou as animações em uma fila por lote de compra. O relatório de verificação registrou oito voos de cartas para oito cartas compradas em uma partida; a tarefa continua em revisão, portanto esse é o resultado registrado na verificação, ainda sem minha aprovação final.</p><figure class="kg-card kg-image-card"><img src="https://blog.maykcoisa.com.br/content/images/projetos/palworld-card-game/game-hub-tarefa-verificacao.jpg" class="kg-image" alt="Relatório da tarefa PAL-0016 no Game Hub com instruções de teste e a verificação de oito cartas compradas para oito animações." loading="lazy"></figure><p>O relatório explica como testar a correção e o que foi conferido antes da minha revisão.</p><h2 id="dar-continuidade-%C3%A0-vontade-de-criar">Dar continuidade à vontade de criar</h2><p>Estou aprendendo a desenvolver jogos enquanto construo uma forma de continuar naquele universo. A IA tornou essa tentativa possível para mim, e o trabalho de explicar a ideia, organizar as etapas e conferir o resultado foi ganhando forma junto com o jogo.</p><p>Para quem quiser jogar também, as versões estão na <a href="https://github.com/mayccoisa/palworld-card-game-releases/releases/latest?ref=localhost">página de downloads do projeto</a>.</p><p>Quando construir fica fácil, o que você tira do papel? Se uma vontade antiga já virou projeto com ajuda de IA, vou gostar de conhecer o que você fez.</p>
+<!--kg-card-begin: html-->
+<!-- case:inicio -->
+<!--kg-card-end: html-->
+<h2>O que aprendi construindo</h2>
+<ul><li>Implementar as regras oficiais me fez entender cada mecanismo por dentro: tamanho do baralho, cópias por carta, Souls, fases do turno e as interações entre efeitos. Cada regra ganhou um roteiro de teste.</li><li>Os testes foram a parte mais reveladora: jogar, travar, voltar e perceber que a regra estava certa no código mas invisível na tela.</li><li>O tutorial é uma partida roteirizada que apresenta uma mecânica por vez, do objetivo até a vitória.</li><li>O feedback vem também da animação: a invocação cresce com a raridade da carta, e ataque, dano e destruição têm resposta visual própria.</li></ul>
+<p>O jogo está em testes, instalável no Windows e no Android. Mais do que o jogo em si, ficou o aprendizado de produto: regra correta não basta, o usuário precisa ver o que aconteceu e o que pode fazer em seguida. É a mesma pergunta que faço em qualquer interface.</p>
+<figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://blog.maykcoisa.com.br/content/images/cases/palworld-duelo-livre.webp" class="kg-image" alt="Duelo Livre: 28 duelistas entre decks oficiais, campeões de torneio e listas da comunidade, com placar salvo." loading="lazy" width="1600" height="900"><figcaption>Duelo Livre: 28 duelistas entre decks oficiais, campeões de torneio e listas da comunidade, com placar salvo.</figcaption></figure>
+<figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://blog.maykcoisa.com.br/content/images/cases/palworld-batalha.webp" class="kg-image" alt="Mesa de combate com as regras oficiais: Souls, fases do turno e as decisões no centro da mesa." loading="lazy" width="1440" height="900"><figcaption>Mesa de combate com as regras oficiais: Souls, fases do turno e as decisões no centro da mesa.</figcaption></figure>
+<figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://blog.maykcoisa.com.br/content/images/cases/palworld-invocacao-rara.webp" class="kg-image" alt="Invocação rara: cartas de raridade alta ganham uma cena em tela cheia com a ilustração." loading="lazy" width="1440" height="900"><figcaption>Invocação rara: cartas de raridade alta ganham uma cena em tela cheia com a ilustração.</figcaption></figure>
+<figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://blog.maykcoisa.com.br/content/images/cases/palworld-catalogo.webp" class="kg-image" alt="Catálogo com busca e filtros por cor, tipo e custo, com o efeito completo em português ou inglês." loading="lazy" width="1440" height="900"><figcaption>Catálogo com busca e filtros por cor, tipo e custo, com o efeito completo em português ou inglês.</figcaption></figure>
+<!--kg-card-begin: html-->
+<!-- case:fim -->
+<!--kg-card-end: html-->
         </div>
 
             <div class="post-tags">
                 <span>Assuntos</span>
-                <a href="/tag/tecnologia/">Tecnologia</a>
+                <a href="/tag/jogos/">Jogos</a><a href="/tag/tecnologia/">Tecnologia</a>
             </div>
 
         <div class="post-author">
@@ -186,68 +216,46 @@ Tecnologia</a>
         </div>
 
                     <section class="related">
-                        <span class="eyebrow">Continue lendo</span>
-                        <h2>Outras descobertas</h2>
+                        <h2>Continue por aqui</h2>
                         <div class="grid grid-related">
                             <article class="card">
-    <a class="card-link" href="/content-studio/">
+    <a class="card-link" href="/green-island-adventure/">
         <div class="card-art duo">
                 <img
-                    src="/content/images/size/w600/projetos/content-studio/artigo.jpg"
-                    alt="Tela de revisão do Content Studio com o texto de um artigo à esquerda e as decisões de aprovação à direita"
+                    src="/content/images/size/w600/cases/green-island-adventure.webp"
+                    alt="Ilustração do case Green Island Adventure"
                     loading="lazy"
                     width="600"
                     height="380"
                 />
         </div>
 
-        <span class="tag">Blog</span>
-        <h3>Como o Content Studio organiza a produção de artigos do Maykcoisa</h3>
-        <p>O estúdio editorial que montei para transformar uma ideia em artigo, post, carrossel e roteiro, com revisão e histórico de versões.</p>
+        <span class="categoria" data-cat="jogos">Jogo · RPG e exploração · Em ideação</span>
+        <h3>Green Island Adventure</h3>
+        <p>Conceito de RPG com exploração, cartas e progressão de Nen, inspirado em Hunter × Hunter.</p>
         <div class="meta">
-            16 nov 2026 <span aria-hidden="true">·</span>
-            5 min de leitura
+            12 out 2026 <span aria-hidden="true">·</span>
+            1 min de leitura
         </div>
     </a>
 </article>
 <article class="card">
-    <a class="card-link" href="/da-ideia-ao-primeiro-projeto-com-ia/">
+    <a class="card-link" href="/dimensions-x/">
         <div class="card-art duo">
                 <img
-                    src="/content/images/size/w600/exemplos/da-ideia-ao-primeiro-projeto-com-ia.jpg"
-                    alt="Da ideia ao primeiro projeto: por onde começar com IA"
+                    src="/content/images/size/w600/cases/dimensions-x.webp"
+                    alt="Ilustração do case Dimensions X"
                     loading="lazy"
                     width="600"
                     height="380"
                 />
         </div>
 
-        <span class="tag">Blog</span>
-        <h3>Da ideia ao primeiro projeto: por onde começar com IA</h3>
-        <p>Um olhar prático sobre ferramentas, escolhas e o primeiro passo para construir algo seu.</p>
+        <span class="categoria" data-cat="jogos">Jogo · Card game autoral · Em ideação</span>
+        <h3>Dimensions X</h3>
+        <p>Três dimensões, criaturas e dados num card game de regras próprias ainda em construção.</p>
         <div class="meta">
-            8 nov 2026 <span aria-hidden="true">·</span>
-            3 min de leitura
-        </div>
-    </a>
-</article>
-<article class="card">
-    <a class="card-link" href="/um-setup-que-trabalha-a-seu-favor/">
-        <div class="card-art duo">
-                <img
-                    src="/content/images/size/w600/exemplos/um-setup-que-trabalha-a-seu-favor.jpg"
-                    alt="Um setup que trabalha a seu favor"
-                    loading="lazy"
-                    width="600"
-                    height="380"
-                />
-        </div>
-
-        <span class="tag">Blog</span>
-        <h3>Um setup que trabalha a seu favor</h3>
-        <p>Um espaço com menos distrações e mais lugar para o que você quer fazer.</p>
-        <div class="meta">
-            5 nov 2026 <span aria-hidden="true">·</span>
+            12 out 2026 <span aria-hidden="true">·</span>
             1 min de leitura
         </div>
     </a>
@@ -260,29 +268,30 @@ Tecnologia</a>
 
     </main>
 
-    <footer class="site-foot">
-    <div class="wrap foot-bar">
-        <a class="brand brand-foot" href="https://blog.maykcoisa.com.br" aria-label="Maykcoisa — página inicial">
-                <img class="brand-mark" src="/assets/images/marca.png?v=alCYOouK3Oz5Vdlj" alt="" width="30" height="30" />
-                <span class="brand-word">Maykcoisa</span>
+    <footer class="rodape">
+    <div class="wrap rodape-barra">
+        <a class="marca" href="https://blog.maykcoisa.com.br" aria-label="Maykcoisa, página inicial">
+            <svg class="marca-simbolo" aria-hidden="true" focusable="false" viewBox="240 348 775 635" xmlns="http://www.w3.org/2000/svg"><path fill="#7518FF" d="M240 468C240 400 295 348 371 348C410 348 440 360 466 385L592 512Q626 541 661 512L748 434C762 422 790 422 806 434C826 448 836 468 836 492C836 590 690 740 562 740C535 740 512 731 497 719C470 700 440 674 418 652L466 768C477 796 483 822 483 852C483 925 430 983 359 983C293 983 240 930 240 866ZM935 539C985 592 1015 645 1015 700V866C1015 932 955 983 887 983C850 983 815 967 787 942L655 818C640 804 643 785 660 776C770 718 895 650 935 539Z"/><path fill="#FF684F" d="M793 399C815 367 852 348 893 348C962 348 1015 402 1015 468V583C960 490 890 430 793 399Z"/></svg>
+            <span class="marca-nome">Maykcoisa</span>
         </a>
 
-        <p class="foot-tagline">Thoughts, stories and ideas.</p>
+        <nav class="rodape-menu" aria-label="Navegação do rodapé">
+            <a href="https://blog.maykcoisa.com.br/portfolio/">Portfólio</a>
+            <a href="https://blog.maykcoisa.com.br/projetos/">Projetos</a>
+            <a href="https://blog.maykcoisa.com.br/referencias/">Referências</a>
+            <a href="https://blog.maykcoisa.com.br/sobre/">Sobre</a>
+            <a href="https://blog.maykcoisa.com.br/#contato">Contato</a>
+            <a href="https://blog.maykcoisa.com.br/rss.xml">RSS</a>
+        </nav>
 
-        <div class="foot-meta">
-            <span>© 2026 Maykcoisa</span>
-            <a class="foot-rss" href="https://blog.maykcoisa.com.br/projetos/">Projetos</a>
-            <a class="foot-rss" href="https://blog.maykcoisa.com.br/referencias/">Referências</a>
-            <a class="foot-rss" href="https://blog.maykcoisa.com.br/sobre/">Sobre</a>
-            <a class="foot-rss" href="https://github.com/mayccoisa" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-            <a class="foot-rss" href="https://blog.maykcoisa.com.br/rss.xml">RSS</a>
-        </div>
+        <span class="rodape-direitos">© 2026 Maycon Rocha</span>
     </div>
 </footer>
 
-    <script src="/assets/js/main.js?v=GQeuFZok4lmgwMrv" defer></script>
-    <script src="/assets/js/busca.js?v=xmnn81uLn20d6sSp" defer></script>
-    <script src="/assets/js/lightbox.js?v=BITm6jsULEIyNDK2" defer></script>
+    <script src="/assets/js/main.js?v=yHiW07jcEAUayJll" defer></script>
+    <script src="/assets/js/inicio.js?v=BVUuwFSVkN_R5LkV" defer></script>
+    <script src="/assets/js/busca.js?v=-HPNnok6zMCWnkOq" defer></script>
+    <script src="/assets/js/lightbox.js?v=An444S0dGhvB99t-" defer></script>
     
 </body>
 </html>

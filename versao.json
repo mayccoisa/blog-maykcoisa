@@ -1,7 +1,7 @@
 {
-  "versao": "1.1.0",
-  "data": "2026-11-20",
-  "sourceCommit": "fcf73425438d52fa251ae0668f68ce2b94826428",
+  "versao": "2.0.0",
+  "data": "2026-12-23",
+  "sourceCommit": "a6b33c34cdbcfc36c928f91f823dc8d06e655922",
   "assets": [
     {
       "arquivo": "assets/images/projetos/savevault-v1.webp",
@@ -17,6 +17,16 @@
       "arquivo": "assets/images/projetos/content-studio-v1.webp",
       "bytes": 86744,
       "sha256": "a7aebd86626e869fe47b2fc24e41d5fc50e1515df8a934e6e361d175f60df232"
+    },
+    {
+      "arquivo": "assets/css/inicio.css",
+      "bytes": 26724,
+      "sha256": "6921a65baf3d835098bf5a80260f74750d9cf7367ddb5a4f6af2cb084e0a76ab"
+    },
+    {
+      "arquivo": "assets/js/inicio.js",
+      "bytes": 3791,
+      "sha256": "05552ec0549590dfd1e4b915634a20fe9ea5fc4df6f58ab616140e8c75c723c0"
     }
   ]
 }

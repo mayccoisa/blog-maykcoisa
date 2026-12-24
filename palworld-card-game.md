@@ -1,14 +1,14 @@
 > ## Content Index
-> Fetch the complete content index at: http://localhost:2368/llms.txt
+> Fetch the complete content index at: https://blog.maykcoisa.com.br/llms.txt
 > Use this file to discover other available public pages before exploring further.
 
 # Quando construir fica fácil, o que você tira do papel?
-- URL: http://localhost:2368/palworld-card-game/
+- URL: https://blog.maykcoisa.com.br/palworld-card-game/
 - Published: 2026-11-16T10:00:00.000Z
 - Updated: 2026-11-19T00:46:48.000Z
 - Description: Como construí, sem saber desenvolver jogos, um jogo de cartas de fã do Palworld organizando o trabalho dos agentes de IA.
 - Author: Maycon Rocha
-- Tags: Tecnologia
+- Tags: Jogos, Tecnologia, #area-card-game, #estado-em-testes, #rotulo-regras-oficiais-do-card-game, #rotulo-28-duelistas-no-duelo-livre, #rotulo-windows-android-e-controle, #par-palworld-card-game, #traduzido
 
 Palworld foi o jogo que mais joguei neste ano. Eu ligava o PC com vontade de voltar àquele mundo, explorar os biomas e descobrir monstros, itens e dungeons. Queria continuar aquela experiência, e essa vontade também me levou ao jogo de cartas.
 
@@ -63,3 +63,28 @@ Estou aprendendo a desenvolver jogos enquanto construo uma forma de continuar na
 Para quem quiser jogar também, as versões estão na [página de downloads do projeto](https://github.com/mayccoisa/palworld-card-game-releases/releases/latest?ref=localhost).
 
 Quando construir fica fácil, o que você tira do papel? Se uma vontade antiga já virou projeto com ajuda de IA, vou gostar de conhecer o que você fez.
+
+## O que aprendi construindo
+
+- Implementar as regras oficiais me fez entender cada mecanismo por dentro: tamanho do baralho, cópias por carta, Souls, fases do turno e as interações entre efeitos. Cada regra ganhou um roteiro de teste.
+- Os testes foram a parte mais reveladora: jogar, travar, voltar e perceber que a regra estava certa no código mas invisível na tela.
+- O tutorial é uma partida roteirizada que apresenta uma mecânica por vez, do objetivo até a vitória.
+- O feedback vem também da animação: a invocação cresce com a raridade da carta, e ataque, dano e destruição têm resposta visual própria.
+
+O jogo está em testes, instalável no Windows e no Android. Mais do que o jogo em si, ficou o aprendizado de produto: regra correta não basta, o usuário precisa ver o que aconteceu e o que pode fazer em seguida. É a mesma pergunta que faço em qualquer interface.
+
+![Duelo Livre: 28 duelistas entre decks oficiais, campeões de torneio e listas da comunidade, com placar salvo.](https://blog.maykcoisa.com.br/content/images/cases/palworld-duelo-livre.webp)
+
+Duelo Livre: 28 duelistas entre decks oficiais, campeões de torneio e listas da comunidade, com placar salvo.
+
+![Mesa de combate com as regras oficiais: Souls, fases do turno e as decisões no centro da mesa.](https://blog.maykcoisa.com.br/content/images/cases/palworld-batalha.webp)
+
+Mesa de combate com as regras oficiais: Souls, fases do turno e as decisões no centro da mesa.
+
+![Invocação rara: cartas de raridade alta ganham uma cena em tela cheia com a ilustração.](https://blog.maykcoisa.com.br/content/images/cases/palworld-invocacao-rara.webp)
+
+Invocação rara: cartas de raridade alta ganham uma cena em tela cheia com a ilustração.
+
+![Catálogo com busca e filtros por cor, tipo e custo, com o efeito completo em português ou inglês.](https://blog.maykcoisa.com.br/content/images/cases/palworld-catalogo.webp)
+
+Catálogo com busca e filtros por cor, tipo e custo, com o efeito completo em português ou inglês.
