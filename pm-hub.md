@@ -5,7 +5,7 @@
 # Product Hub
 - URL: https://blog.maykcoisa.com.br/pm-hub/
 - Published: 2026-06-12T12:52:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Agentes de IA organizam pesquisa, decisões e entregas para sustentar minha operação de PM solo.
 - Author: Maycon Rocha
 - Tags: Produtos, #area-ia-e-produto, #rotulo-26-produtos, #rotulo-23-iniciativas, #rotulo-409-tarefas, #par-pm-hub, #traduzido

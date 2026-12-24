@@ -5,7 +5,7 @@
 # UAW: one view of every account
 - URL: https://blog.maykcoisa.com.br/en/uaw-one-view-of-every-account/
 - Published: 2026-09-15T12:57:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Consolidated data from 141 customers in one platform used by five teams.
 - Author: Maycon Rocha
 - Tags: WeON, #area-en-internal-product, #rotulo-en-141-customers, #rotulo-en-30-users, #rotulo-en-five-teams, #par-uaw, #traduzido, #en

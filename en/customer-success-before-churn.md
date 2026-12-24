@@ -5,7 +5,7 @@
 # Customer success before churn
 - URL: https://blog.maykcoisa.com.br/en/customer-success-before-churn/
 - Published: 2026-06-12T12:59:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Brought account health and revenue at risk together so managers could act earlier.
 - Author: Maycon Rocha
 - Tags: WeON, #area-en-customer-success, #rotulo-en-healthscore, #rotulo-en-revenue-at-risk, #par-weon-customer-success-hub, #traduzido, #en

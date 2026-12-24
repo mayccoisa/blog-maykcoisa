@@ -5,7 +5,7 @@
 # Register Life
 - URL: https://blog.maykcoisa.com.br/en/register-life-app/
 - Published: 2026-05-21T12:51:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Tasks, habits and metrics in one flow, with less effort to log progress and stay consistent.
 - Author: Maycon Rocha
 - Tags: Products, #area-en-routines-and-habits, #rotulo-en-kanban-routines, #rotulo-en-cross-module-streaks, #rotulo-en-offline-first, #par-register-life, #traduzido, #en

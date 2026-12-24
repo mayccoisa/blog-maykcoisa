@@ -5,7 +5,7 @@
 # Register Life
 - URL: https://blog.maykcoisa.com.br/register-life/
 - Published: 2026-05-21T12:51:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Tarefas, hábitos e métricas num só fluxo, com menos esforço para registrar e manter a constância.
 - Author: Maycon Rocha
 - Tags: Produtos, #area-rotina-e-habitos, #rotulo-kanban-rotinas, #rotulo-streaks-entre-modulos, #rotulo-offline-primeiro, #par-register-life, #traduzido

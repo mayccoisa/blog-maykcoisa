@@ -5,7 +5,7 @@
 # Customer Success antes do churn
 - URL: https://blog.maykcoisa.com.br/weon-customer-success-hub/
 - Published: 2026-06-12T12:59:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Reuni saúde da carteira e receita em risco para antecipar a ação dos gestores.
 - Author: Maycon Rocha
 - Tags: WeON, #area-customer-success, #rotulo-healthscore, #rotulo-receita-em-risco, #par-weon-customer-success-hub, #traduzido

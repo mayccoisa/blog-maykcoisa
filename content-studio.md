@@ -44,7 +44,7 @@ Os perfis ajudam o agente a preparar cada peça para o canal em que será usada,
 
 Para escrever artigos, o Otavio consulta a skill `escrever-blog`. Quando chego com um assunto ainda pouco desenvolvido, ela orienta uma conversa para aproveitar o que já contei e aprofundar as partes vagas. Antes de redigir, o agente apresenta sua interpretação e uma proposta de estrutura para eu confirmar. Se já forneci o material ou pedi uma revisão específica, ele segue a partir desse contexto.
 
-Depois da redação, entra a `humanizer`. Adaptei para o projeto a [Humanizer, de blader](https://github.com/blader/humanizer?ref=localhost), com orientações de português e de ritmo para os meus textos. Quero mais continuidade entre as ideias e menos frases picadas, preservando os fatos e o que estou tentando dizer.
+Depois da redação, entra a `humanizer`. Adaptei para o projeto a [Humanizer, de blader](https://github.com/blader/humanizer), com orientações de português e de ritmo para os meus textos. Quero mais continuidade entre as ideias e menos frases picadas, preservando os fatos e o que estou tentando dizer.
 
 O arquivo de instruções do Otavio e essas skills ficam junto do projeto, nas pastas `.claude/agents/` e `.claude/skills/`. Quando identifico um problema recorrente na escrita, posso ajustar a orientação correspondente e acompanhar a alteração pelo Git. O texto resultante volta para minha leitura antes de eu decidir o que fazer com ele.
 
@@ -66,6 +66,6 @@ Quero usar o Content Studio no dia a dia para perceber o que está faltando e o 
 
 Construir um jogo de fã de Palworld e construir uma ferramenta para cuidar do blog atendem a vontades diferentes. São dois exemplos do que estou conseguindo experimentar com IA, levando para os projetos o trabalho de definir o que quero e conferir o que foi entregue.
 
-O código do Studio está em um repositório privado. Os outros projetos estão na [página de projetos do Maykcoisa](https://blog.maykcoisa.com.br/projetos/?ref=localhost), onde também quero compartilhar as decisões e os ajustes que forem surgindo.
+O código do Studio está em um repositório privado. Os outros projetos estão na [página de projetos do Maykcoisa](https://blog.maykcoisa.com.br/projetos/), onde também quero compartilhar as decisões e os ajustes que forem surgindo.
 
 Quando construir fica fácil, o que você tira do papel? Se você criou alguma ferramenta para manter uma ideia funcionando na sua rotina, conte como ela entrou no seu dia a dia.

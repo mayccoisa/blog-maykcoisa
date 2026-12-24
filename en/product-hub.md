@@ -5,7 +5,7 @@
 # Product Hub
 - URL: https://blog.maykcoisa.com.br/en/product-hub/
 - Published: 2026-06-12T12:52:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: AI agents organize research, decisions and delivery to support my work as a solo PM.
 - Author: Maycon Rocha
 - Tags: Products, #area-en-ai-and-product, #rotulo-en-26-products, #rotulo-en-23-initiatives, #rotulo-en-409-tasks, #par-pm-hub, #traduzido, #en

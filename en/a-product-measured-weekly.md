@@ -5,7 +5,7 @@
 # A product measured weekly
 - URL: https://blog.maykcoisa.com.br/en/a-product-measured-weekly/
 - Published: 2026-11-02T12:56:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Real usage (GA4), initiatives and tickets read together to prioritize with data.
 - Author: Maycon Rocha
 - Tags: WeON, #area-en-product-analytics, #rotulo-en-14-965-mau, #rotulo-en-62-customers-measured, #rotulo-en-46-initiatives, #par-weon-product-ops, #traduzido, #en

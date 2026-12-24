@@ -60,7 +60,7 @@ O relatório explica como testar a correção e o que foi conferido antes da min
 
 Estou aprendendo a desenvolver jogos enquanto construo uma forma de continuar naquele universo. A IA tornou essa tentativa possível para mim, e o trabalho de explicar a ideia, organizar as etapas e conferir o resultado foi ganhando forma junto com o jogo.
 
-Para quem quiser jogar também, as versões estão na [página de downloads do projeto](https://github.com/mayccoisa/palworld-card-game-releases/releases/latest?ref=localhost).
+Para quem quiser jogar também, as versões estão na [página de downloads do projeto](https://github.com/mayccoisa/palworld-card-game-releases/releases/latest).
 
 Quando construir fica fácil, o que você tira do papel? Se uma vontade antiga já virou projeto com ajuda de IA, vou gostar de conhecer o que você fez.
 

@@ -5,7 +5,7 @@
 # De omnichannel a CRM
 - URL: https://blog.maykcoisa.com.br/crm-redesign/
 - Published: 2026-06-12T12:53:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Reposicionamos o produto pela arquitetura de informação e pelo histórico unificado.
 - Author: Maycon Rocha
 - Tags: WeON, #area-experiencia, #rotulo-arquitetura-de-informacao, #rotulo-historico-unificado, #par-crm-redesign, #traduzido

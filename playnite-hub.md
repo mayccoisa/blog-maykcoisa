@@ -5,12 +5,12 @@
 # Playnite Hub
 - URL: https://blog.maykcoisa.com.br/playnite-hub/
 - Published: 2026-08-22T12:50:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Biblioteca, horas jogadas e saves dos meus aparelhos reunidos numa conta.
 - Author: Maycon Rocha
 - Tags: Produtos, #area-biblioteca-de-jogos, #rotulo-1-462-jogos-2-aparelhos, #rotulo-sessao-somada-por-aparelho, #rotulo-pt-en-es, #par-playnite-hub, #traduzido
 
-[Ver o produto no ar](https://playnite-hub.web.app/?ref=localhost)
+[Ver o produto no ar](https://playnite-hub.web.app)
 
 ## O problema
 

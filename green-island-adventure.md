@@ -5,7 +5,7 @@
 # Green Island Adventure
 - URL: https://blog.maykcoisa.com.br/green-island-adventure/
 - Published: 2026-10-12T12:48:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Conceito de RPG com exploração, cartas e progressão de Nen, inspirado em Hunter × Hunter.
 - Author: Maycon Rocha
 - Tags: Jogos, #area-rpg-e-exploracao, #estado-em-ideacao, #rotulo-rpg-2d-em-godot, #rotulo-seis-categorias-de-nen, #rotulo-cartas-e-exploracao, #par-green-island-adventure, #traduzido

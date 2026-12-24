@@ -5,7 +5,7 @@
 # How Content Studio organizes the articles on Maykcoisa
 - URL: https://blog.maykcoisa.com.br/en/how-content-studio-works/
 - Published: 2026-11-16T09:00:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: The editorial studio I built to turn an idea into an article, a post, a carousel and a script, with review and version history.
 - Author: Maycon Rocha
 - Tags: Technology, #par-content-studio, #traduzido, #en
@@ -44,7 +44,7 @@ The profiles help the agent prepare each piece for the channel where it will be 
 
 To write articles, Otavio uses the \`escrever-blog\` skill. When I arrive with a topic that is still underdeveloped, it guides a conversation to make use of what I have already said and dig into the vague parts. Before writing, the agent presents its interpretation and a proposed structure for me to confirm. If I have already provided the material or asked for a specific revision, it continues from that context.
 
-After the draft comes \`humanizer\`. I adapted [Humanizer, by blader](https://github.com/blader/humanizer?ref=localhost), for the project, with guidance on Portuguese and on the rhythm of my texts. I want more continuity between ideas and fewer choppy sentences, while preserving the facts and what I am trying to say.
+After the draft comes \`humanizer\`. I adapted [Humanizer, by blader](https://github.com/blader/humanizer), for the project, with guidance on Portuguese and on the rhythm of my texts. I want more continuity between ideas and fewer choppy sentences, while preserving the facts and what I am trying to say.
 
 Otavio's instruction file and these skills live with the project, in the \`.claude/agents/\` and \`.claude/skills/\` folders. When I spot a recurring problem in the writing, I can adjust the corresponding guidance and track the change in Git. The resulting text comes back to me to read before I decide what to do with it.
 

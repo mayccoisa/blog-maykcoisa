@@ -5,7 +5,7 @@
 # Produto medido toda semana
 - URL: https://blog.maykcoisa.com.br/weon-product-ops/
 - Published: 2026-11-02T12:56:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Uso real (GA4), iniciativas e chamados lidos juntos para priorizar com dado.
 - Author: Maycon Rocha
 - Tags: WeON, #area-product-analytics, #rotulo-14-965-mau, #rotulo-62-clientes-medidos, #rotulo-46-iniciativas, #par-weon-product-ops, #traduzido

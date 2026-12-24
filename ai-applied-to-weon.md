@@ -5,7 +5,7 @@
 # XRM: da conversa à decisão
 - URL: https://blog.maykcoisa.com.br/ai-applied-to-weon/
 - Published: 2026-06-12T12:58:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Transformei conversas em inteligência para o CRM, com IA e aprovação humana.
 - Author: Maycon Rocha
 - Tags: WeON, #area-ia-aplicada, #rotulo-churnbuster, #rotulo-monitoria, #par-ai-applied-to-weon, #traduzido

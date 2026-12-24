@@ -5,7 +5,7 @@
 # UAW: a carteira numa só tela
 - URL: https://blog.maykcoisa.com.br/uaw/
 - Published: 2026-09-15T12:57:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Consolidei dados de 141 clientes numa plataforma usada por cinco áreas.
 - Author: Maycon Rocha
 - Tags: WeON, #area-produto-interno, #rotulo-141-clientes, #rotulo-30-usuarios, #rotulo-cinco-areas, #par-uaw, #traduzido

@@ -5,7 +5,7 @@
 # Integrações sem fila de engenharia
 - URL: https://blog.maykcoisa.com.br/integration-hub/
 - Published: 2026-06-12T12:55:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Abrimos automações e webhooks para conectar sistemas sem uma sprint por cliente.
 - Author: Maycon Rocha
 - Tags: WeON, #area-plataforma, #rotulo-rd-station, #rotulo-pipedrive, #rotulo-webhooks, #par-integration-hub, #traduzido

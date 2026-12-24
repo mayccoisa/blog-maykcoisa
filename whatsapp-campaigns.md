@@ -5,7 +5,7 @@
 # Campanhas que saem da planilha
 - URL: https://blog.maykcoisa.com.br/whatsapp-campaigns/
 - Published: 2026-06-12T12:54:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Levamos a operação manual para cadências de WhatsApp segmentadas por tag.
 - Author: Maycon Rocha
 - Tags: WeON, #area-growth, #rotulo-whatsapp, #rotulo-segmentacao-por-tag, #par-whatsapp-campaigns, #traduzido

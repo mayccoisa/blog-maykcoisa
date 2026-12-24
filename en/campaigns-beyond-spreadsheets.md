@@ -5,7 +5,7 @@
 # Campaigns beyond spreadsheets
 - URL: https://blog.maykcoisa.com.br/en/campaigns-beyond-spreadsheets/
 - Published: 2026-06-12T12:54:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Moved manual outreach into WhatsApp sequences segmented by CRM tags.
 - Author: Maycon Rocha
 - Tags: WeON, #area-en-growth, #rotulo-en-whatsapp, #rotulo-en-tag-based-segments, #par-whatsapp-campaigns, #traduzido, #en

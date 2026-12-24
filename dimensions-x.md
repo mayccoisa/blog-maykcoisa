@@ -5,7 +5,7 @@
 # Dimensions X
 - URL: https://blog.maykcoisa.com.br/dimensions-x/
 - Published: 2026-10-12T12:47:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: Três dimensões, criaturas e dados num card game de regras próprias ainda em construção.
 - Author: Maycon Rocha
 - Tags: Jogos, #area-card-game-autoral, #estado-em-ideacao, #rotulo-regras-autorais, #rotulo-tres-dimensoes-tres-decks, #rotulo-ilustracoes-em-anime, #par-dimensions-x, #traduzido

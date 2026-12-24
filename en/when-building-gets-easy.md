@@ -5,7 +5,7 @@
 # When building gets easy, what do you bring to life?
 - URL: https://blog.maykcoisa.com.br/en/when-building-gets-easy/
 - Published: 2026-11-16T10:00:00.000Z
-- Updated: 2026-12-24T01:52:33.000Z
+- Updated: 2026-12-24T11:48:44.000Z
 - Description: How I built a Palworld fan card game without knowing game development, by organizing the work of AI agents.
 - Author: Maycon Rocha
 - Tags: Games, Technology, #area-en-card-game, #estado-en-in-testing, #rotulo-en-official-card-game-rules, #rotulo-en-28-opponents-in-free-duel, #rotulo-en-windows-android-and-controller, #par-palworld-card-game, #traduzido, #en
@@ -60,7 +60,7 @@ The report explains how to test the fix and what was checked before my review.
 
 I am learning to make games while building a way to stay in that universe. AI made this attempt possible for me, and the work of explaining the idea, organizing the stages and checking the result took shape along with the game.
 
-If you want to play too, the builds are on the [project's download page](https://github.com/mayccoisa/palworld-card-game-releases/releases/latest?ref=localhost).
+If you want to play too, the builds are on the [project's download page](https://github.com/mayccoisa/palworld-card-game-releases/releases/latest).
 
 When building gets easy, what do you bring to life? If an old wish of yours has already become a project with the help of AI, I would love to see what you made.
 
